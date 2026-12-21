@@ -1,0 +1,15 @@
+{
+  "released_components_sha256": {
+    "development": "65c1026169f20c74c7739752009ade3f025a564b22f64dc5dd561af55162b6bf",
+    "heldout": "a1d69eec5e7b17a3c7ab4d773ec961fef24054e73efae344e249c1713076b650",
+    "transfer": "6a3f17f2f21eb39a8e286b2cd304ab0136d5ec1b2ac5a4be2a944a039f5207a6",
+    "extractor": "fd747e5045dc24b351e63a4e6497c16008550356b793db0ee25570a2c9ae462b"
+  },
+  "executed_source_sha256": {
+    "development": "cc194f3f57a5e7fdb2bef48ab0385707e61859bdaf816c9c679fc7f552cf1c66",
+    "heldout": "0fa2e9bc6b3936c3be9844f18eb5662631020a5f68d2a20858f8818c31e4f65e",
+    "transfer": "1c26d707d5134c3b02a0ffb06af86340e285d8b790d15d753374affc12a458d9",
+    "extractor": "fd747e5045dc24b351e63a4e6497c16008550356b793db0ee25570a2c9ae462b"
+  },
+  "description": "Computational functions and statistical blocks used by the fresh-computation entry point. The original module hashes authenticate the frozen input plans; the released component hashes authenticate the extracted source."
+}

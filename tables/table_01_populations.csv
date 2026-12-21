@@ -1,0 +1,5 @@
+Evaluation,Training (negative/positive),Test (negative/positive),Test total
+CREPE → FalseQA,128/128,683/683,"1,366"
+AVeriTeC,"356/1,243",65/238,303
+BuzzfeedUSE,748/41,326/14,340
+Reciprocal transfer (for each direction),256 total,256 total,256

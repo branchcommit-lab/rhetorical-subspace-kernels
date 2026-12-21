@@ -1,0 +1,5 @@
+Model,Source → target,G,P,R
+Qwen,CREPE → FalseQA,0.5809,0.5650,0.6214
+Qwen,FalseQA → CREPE,0.6727,0.6855,0.6094
+Llama,CREPE → FalseQA,0.5739,0.5789,0.6215
+Llama,FalseQA → CREPE,0.6277,0.6273,0.5421

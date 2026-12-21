@@ -1,0 +1,594 @@
+[
+  {
+    "model": "Qwen",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 1.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.013916015625,
+      "bootstrap_standard_error": 0.0034196869374462915,
+      "descriptive_percentile_95_interval": [
+        0.0069580078125,
+        0.02056884765625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.013702392578125,
+      "bootstrap_standard_error": 0.0033844306539251353,
+      "descriptive_percentile_95_interval": [
+        0.006805419921875,
+        0.020294189453125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.01568603515625,
+      "bootstrap_standard_error": 0.01715504760372115,
+      "descriptive_percentile_95_interval": [
+        -0.0499267578125,
+        0.016908264160156228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 1.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.01177978515625,
+      "bootstrap_standard_error": 0.0033173760391360034,
+      "descriptive_percentile_95_interval": [
+        0.00506591796875,
+        0.01806640625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.011627197265625,
+      "bootstrap_standard_error": 0.003298729177249676,
+      "descriptive_percentile_95_interval": [
+        0.004912567138671876,
+        0.017852783203125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.01922607421875,
+      "bootstrap_standard_error": 0.01788065589960488,
+      "descriptive_percentile_95_interval": [
+        -0.05487060546875,
+        0.015199279785156228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 10.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.00567626953125,
+      "bootstrap_standard_error": 0.002748901627632211,
+      "descriptive_percentile_95_interval": [
+        0.0003662109375,
+        0.011109924316406228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.005523681640625,
+      "bootstrap_standard_error": 0.002745613151291295,
+      "descriptive_percentile_95_interval": [
+        0.00021286010742187526,
+        0.01104736328125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.03485107421875,
+      "bootstrap_standard_error": 0.011316557317194578,
+      "descriptive_percentile_95_interval": [
+        -0.05755767822265625,
+        -0.01318359375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 10.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.00494384765625,
+      "bootstrap_standard_error": 0.002720666149510811,
+      "descriptive_percentile_95_interval": [
+        -0.00030517578125,
+        0.01025390625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.004791259765625,
+      "bootstrap_standard_error": 0.0027203361439780195,
+      "descriptive_percentile_95_interval": [
+        -0.00048828125,
+        0.010223388671875
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.0341796875,
+      "bootstrap_standard_error": 0.011654775037780419,
+      "descriptive_percentile_95_interval": [
+        -0.05786285400390625,
+        -0.01202392578125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 1.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.0125732421875,
+      "bootstrap_standard_error": 0.00501721778842571,
+      "descriptive_percentile_95_interval": [
+        0.00335693359375,
+        0.0234375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.012664794921875,
+      "bootstrap_standard_error": 0.0050077459341719074,
+      "descriptive_percentile_95_interval": [
+        0.003448486328125,
+        0.023377990722656228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.03692626953125,
+      "bootstrap_standard_error": 0.012338257250192868,
+      "descriptive_percentile_95_interval": [
+        -0.0615234375,
+        -0.013363647460937544
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 1.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.012939453125,
+      "bootstrap_standard_error": 0.004910049161085229,
+      "descriptive_percentile_95_interval": [
+        0.00396728515625,
+        0.02362060546875
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.01300048828125,
+      "bootstrap_standard_error": 0.004898418070131677,
+      "descriptive_percentile_95_interval": [
+        0.004088592529296876,
+        0.023683166503906228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.037353515625,
+      "bootstrap_standard_error": 0.012488518448409442,
+      "descriptive_percentile_95_interval": [
+        -0.06262359619140626,
+        -0.014097595214843772
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 10.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.00860595703125,
+      "bootstrap_standard_error": 0.003809781188776807,
+      "descriptive_percentile_95_interval": [
+        0.0015243530273437505,
+        0.01641845703125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.008880615234375,
+      "bootstrap_standard_error": 0.0038551854889621938,
+      "descriptive_percentile_95_interval": [
+        0.0016166687011718753,
+        0.0167236328125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.00897216796875,
+      "bootstrap_standard_error": 0.007459326351411453,
+      "descriptive_percentile_95_interval": [
+        -0.02331695556640625,
+        0.0057373046875
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 10.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.0089111328125,
+      "bootstrap_standard_error": 0.003775050537773426,
+      "descriptive_percentile_95_interval": [
+        0.0020126342773437505,
+        0.01666259765625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.009185791015625,
+      "bootstrap_standard_error": 0.0038194424730109847,
+      "descriptive_percentile_95_interval": [
+        0.001922607421875,
+        0.016876220703125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.00994873046875,
+      "bootstrap_standard_error": 0.007189299787427516,
+      "descriptive_percentile_95_interval": [
+        -0.02398681640625,
+        0.00433349609375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 1.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.00946044921875,
+      "bootstrap_standard_error": 0.004749095144316068,
+      "descriptive_percentile_95_interval": [
+        0.00030517578125,
+        0.01898193359375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.00958251953125,
+      "bootstrap_standard_error": 0.0047459600038728955,
+      "descriptive_percentile_95_interval": [
+        0.00042724609375,
+        0.01910400390625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.0537109375,
+      "bootstrap_standard_error": 0.016865889936451585,
+      "descriptive_percentile_95_interval": [
+        -0.08709869384765626,
+        -0.021543884277343772
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 1.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.0057373046875,
+      "bootstrap_standard_error": 0.0046183245717384795,
+      "descriptive_percentile_95_interval": [
+        -0.00311279296875,
+        0.01519775390625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.00592041015625,
+      "bootstrap_standard_error": 0.0046271213064708,
+      "descriptive_percentile_95_interval": [
+        -0.0030220031738281247,
+        0.015380859375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.0606689453125,
+      "bootstrap_standard_error": 0.01952544287717719,
+      "descriptive_percentile_95_interval": [
+        -0.09961090087890626,
+        -0.02178955078125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 10.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.00311279296875,
+      "bootstrap_standard_error": 0.003408666077741152,
+      "descriptive_percentile_95_interval": [
+        -0.00341796875,
+        0.01007080078125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.0032958984375,
+      "bootstrap_standard_error": 0.003372120599014553,
+      "descriptive_percentile_95_interval": [
+        -0.00311279296875,
+        0.01025390625
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.04931640625,
+      "bootstrap_standard_error": 0.012703016890593877,
+      "descriptive_percentile_95_interval": [
+        -0.07550048828125,
+        -0.025205993652343772
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 10.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.002685546875,
+      "bootstrap_standard_error": 0.00392293323778431,
+      "descriptive_percentile_95_interval": [
+        -0.00506591796875,
+        0.010438537597656228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.00286865234375,
+      "bootstrap_standard_error": 0.003898394877728059,
+      "descriptive_percentile_95_interval": [
+        -0.0048828125,
+        0.010528564453125
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.0546875,
+      "bootstrap_standard_error": 0.013632815006002878,
+      "descriptive_percentile_95_interval": [
+        -0.08270263671875,
+        -0.029234313964843772
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 1.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": 0.0009765625,
+      "bootstrap_standard_error": 0.006239433046768624,
+      "descriptive_percentile_95_interval": [
+        -0.010926818847656249,
+        0.013427734375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.000732421875,
+      "bootstrap_standard_error": 0.006248367647058615,
+      "descriptive_percentile_95_interval": [
+        -0.011322021484375,
+        0.01318359375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.0167236328125,
+      "bootstrap_standard_error": 0.010494411150111337,
+      "descriptive_percentile_95_interval": [
+        -0.03717041015625,
+        0.004029846191406228
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 1.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": 0.0018310546875,
+      "bootstrap_standard_error": 0.00605344798413796,
+      "descriptive_percentile_95_interval": [
+        -0.00982666015625,
+        0.0140380859375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": 0.0015869140625,
+      "bootstrap_standard_error": 0.006075555065971996,
+      "descriptive_percentile_95_interval": [
+        -0.010102081298828124,
+        0.0140380859375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.02520751953125,
+      "bootstrap_standard_error": 0.012638772840663181,
+      "descriptive_percentile_95_interval": [
+        -0.05029296875,
+        0.0002502441406249112
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 10.0,
+    "removal_variant": "remove_",
+    "target_removal_loss": {
+      "estimate": -0.009033203125,
+      "bootstrap_standard_error": 0.00407008038030312,
+      "descriptive_percentile_95_interval": [
+        -0.0172119140625,
+        -0.00091552734375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": -0.0091552734375,
+      "bootstrap_standard_error": 0.003990091193585816,
+      "descriptive_percentile_95_interval": [
+        -0.01708984375,
+        -0.00115966796875
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.01837158203125,
+      "bootstrap_standard_error": 0.008637698254704725,
+      "descriptive_percentile_95_interval": [
+        -0.03533935546875,
+        -0.0017684936523437722
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 10.0,
+    "removal_variant": "remove_trace_matched_",
+    "target_removal_loss": {
+      "estimate": -0.00628662109375,
+      "bootstrap_standard_error": 0.003602372550304497,
+      "descriptive_percentile_95_interval": [
+        -0.01336669921875,
+        0.0008544921875
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_random": {
+      "estimate": -0.006500244140625,
+      "bootstrap_standard_error": 0.0035267118509530802,
+      "descriptive_percentile_95_interval": [
+        -0.01348876953125,
+        0.00042724609375
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "target_excess_loss_over_PCA": {
+      "estimate": -0.02593994140625,
+      "bootstrap_standard_error": 0.010922150586396992,
+      "descriptive_percentile_95_interval": [
+        -0.0482177734375,
+        -0.005796813964843772
+      ],
+      "bootstrap_repetitions": 5000,
+      "confirmatory_inference": false
+    },
+    "model_forward_intervention": false
+  }
+]

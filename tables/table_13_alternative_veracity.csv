@@ -1,0 +1,11 @@
+Evaluation,Model,TF-IDF,Rnd median,P,G,R
+AVeriTeC fact-checker CV,Llama,0.6218,0.6574,0.7104,0.7649,0.6775
+AVeriTeC group CV,Llama,0.6882,0.7073,0.7616,0.8167,0.7152
+Buzzfeed publisher-proxy CV,Llama,0.6548,0.5642,0.6796,0.7917,0.6971
+CREPE → AVeriTeC,Llama,0.5191,0.4691,0.4965,0.4345,0.4938
+FalseQA → AVeriTeC,Llama,0.4675,0.5634,0.6116,0.6646,0.5522
+AVeriTeC fact-checker CV,Qwen,0.6218,0.6074,0.6837,0.7168,0.6441
+AVeriTeC group CV,Qwen,0.6882,0.6667,0.7398,0.7726,0.6972
+Buzzfeed publisher-proxy CV,Qwen,0.6548,0.5864,0.7211,0.7195,0.6590
+CREPE → AVeriTeC,Qwen,0.5191,0.4943,0.5100,0.4561,0.4769
+FalseQA → AVeriTeC,Qwen,0.4675,0.5362,0.6122,0.6616,0.5499

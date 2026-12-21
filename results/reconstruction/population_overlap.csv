@@ -1,0 +1,9 @@
+model,population_A,population_B,shared_keys,shared_groups,shared_raw_or_supplied_hashes,shared_normalised_hashes,normalised_comparison_available,independence_proven
+Qwen,FalseQA,AVeriTeC,0,0,0,0,True,False
+Qwen,FalseQA,BuzzfeedUSE,0,0,0,0,True,False
+Qwen,AVeriTeC,BuzzfeedUSE,0,0,0,0,True,False
+Qwen,CREPE_to_FalseQA,FalseQA_to_CREPE,0,0,0,0,False,False
+Llama,FalseQA,AVeriTeC,0,0,0,0,True,False
+Llama,FalseQA,BuzzfeedUSE,0,0,0,0,True,False
+Llama,AVeriTeC,BuzzfeedUSE,0,0,0,0,True,False
+Llama,CREPE_to_FalseQA,FalseQA_to_CREPE,0,0,0,0,False,False

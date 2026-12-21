@@ -1,0 +1,76 @@
+{
+  "protocol_sha256": "35e05611c6ddd95240a4fdb17d47718d7b20d1b7822ae30c81f46d3d44ef0e11",
+  "comparisons": [
+    {
+      "model": "Qwen",
+      "experiment": "CREPE_to_FalseQA_confirmation",
+      "system": "rhetorical",
+      "comparator": "generic",
+      "AUROC_difference": 0.01689214536677175,
+      "descriptive_95_interval": [
+        0.0010307316999972507,
+        0.032620758474476284
+      ],
+      "bootstrap_SE": 0.008112720172248141,
+      "primary_comparison": true,
+      "training_uncertainty_included": false,
+      "one_sided_alpha": 0.0125,
+      "adjusted_one_sided_lower_bound": -0.001211711315808078,
+      "primary_success": false
+    },
+    {
+      "model": "Qwen",
+      "experiment": "CREPE_to_FalseQA_confirmation",
+      "system": "rhetorical",
+      "comparator": "PCA",
+      "AUROC_difference": 0.029173249529999556,
+      "descriptive_95_interval": [
+        0.014079592444837922,
+        0.04437864558435454
+      ],
+      "bootstrap_SE": 0.007755709094904709,
+      "primary_comparison": true,
+      "training_uncertainty_included": false,
+      "one_sided_alpha": 0.0125,
+      "adjusted_one_sided_lower_bound": 0.01193760731764301,
+      "primary_success": true
+    },
+    {
+      "model": "Llama",
+      "experiment": "CREPE_to_FalseQA_confirmation",
+      "system": "rhetorical",
+      "comparator": "generic",
+      "AUROC_difference": 0.023353176602234904,
+      "descriptive_95_interval": [
+        0.008736111676802629,
+        0.0382081356687939
+      ],
+      "bootstrap_SE": 0.007605094774804331,
+      "primary_comparison": true,
+      "training_uncertainty_included": false,
+      "one_sided_alpha": 0.0125,
+      "adjusted_one_sided_lower_bound": 0.0062677522942663115,
+      "primary_success": true
+    },
+    {
+      "model": "Llama",
+      "experiment": "CREPE_to_FalseQA_confirmation",
+      "system": "rhetorical",
+      "comparator": "PCA",
+      "AUROC_difference": 0.03862041763042645,
+      "descriptive_95_interval": [
+        0.022782637961452433,
+        0.05442609579218369
+      ],
+      "bootstrap_SE": 0.008084193080186503,
+      "primary_comparison": true,
+      "training_uncertainty_included": false,
+      "one_sided_alpha": 0.0125,
+      "adjusted_one_sided_lower_bound": 0.020246484911755708,
+      "primary_success": true
+    }
+  ],
+  "primary_joint_success": false,
+  "thresholds_changed_after_scoring": false,
+  "negative_or_inconclusive_results_retained": true
+}

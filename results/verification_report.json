@@ -1,0 +1,39 @@
+{
+  "transfer": {
+    "checkpoints": 112,
+    "stored_AUROC_AP_values_recomputed": 2464,
+    "reciprocal_full_size_metrics_recomputed": 176,
+    "matched_directional_interactions_recomputed": 64
+  },
+  "heldout": {
+    "prediction_records": 6,
+    "metrics_recomputed_from_scores": 408,
+    "total_full_size_metrics_recomputed": 584
+  },
+  "arithmetic": {
+    "metric_contrasts_checked_from_saved_metrics": 128,
+    "interaction_estimates_checked_from_saved_metrics": 20,
+    "exact_pair_tests_from_saved_discordant_counts": 8,
+    "primary_joint_success": false,
+    "heldout_metric_source": "six authenticated held-out score records"
+  },
+  "pairs_and_domains": {
+    "candidate_pair_comparisons_from_scores": 8,
+    "domain_point_estimates_from_scores": {
+      "domain_contrasts": 64,
+      "individual_domains": 168
+    }
+  },
+  "bootstrap": {
+    "final_distributions_recomputed": 388,
+    "replicates_per_distribution": 100000,
+    "conditional_sensitivity_estimates_recomputed": 776,
+    "classification_counts": {
+      "unresolved": 200,
+      "supported": 39,
+      "non_estimable": 149
+    }
+  },
+  "scope": "saved score and distribution verification; no new training, inference, or complete end-to-end reproduction",
+  "status": "passed"
+}

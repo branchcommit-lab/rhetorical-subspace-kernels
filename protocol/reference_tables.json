@@ -1,0 +1,451 @@
+{
+  "Table_4_primary_contrasts.csv": [
+    {
+      "Model": "Qwen",
+      "Comparator": "generic",
+      "Difference_pp": "1.689214536677175",
+      "Descriptive_95_lower_pp": "0.10307316999972507",
+      "Descriptive_95_upper_pp": "3.2620758474476284",
+      "Adjusted_lower_pp": "-0.12117113158080779",
+      "Criterion": "Not met"
+    },
+    {
+      "Model": "Qwen",
+      "Comparator": "PCA",
+      "Difference_pp": "2.9173249529999556",
+      "Descriptive_95_lower_pp": "1.4079592444837923",
+      "Descriptive_95_upper_pp": "4.437864558435454",
+      "Adjusted_lower_pp": "1.193760731764301",
+      "Criterion": "Met"
+    },
+    {
+      "Model": "Llama",
+      "Comparator": "generic",
+      "Difference_pp": "2.3353176602234904",
+      "Descriptive_95_lower_pp": "0.8736111676802629",
+      "Descriptive_95_upper_pp": "3.82081356687939",
+      "Adjusted_lower_pp": "0.6267752294266311",
+      "Criterion": "Met"
+    },
+    {
+      "Model": "Llama",
+      "Comparator": "PCA",
+      "Difference_pp": "3.862041763042645",
+      "Descriptive_95_lower_pp": "2.2782637961452434",
+      "Descriptive_95_upper_pp": "5.442609579218368",
+      "Adjusted_lower_pp": "2.024648491175571",
+      "Criterion": "Met"
+    }
+  ],
+  "Table_A1_complete_auc.csv": [
+    {
+      "System": "Surface",
+      "FalseQA_Qwen": "0.5149489055476121",
+      "FalseQA_Llama": "0.5149489055476121",
+      "AVeriTeC_Qwen": "0.4762766645119586",
+      "AVeriTeC_Llama": "0.4762766645119586",
+      "BuzzfeedUSE_Qwen": "0.7304995617879053",
+      "BuzzfeedUSE_Llama": "0.7304995617879053"
+    },
+    {
+      "System": "TF-IDF",
+      "FalseQA_Qwen": "0.5044277571389679",
+      "FalseQA_Llama": "0.5044277571389679",
+      "AVeriTeC_Qwen": "0.6032967032967033",
+      "AVeriTeC_Llama": "0.6032967032967033",
+      "BuzzfeedUSE_Qwen": "0.7605170902716915",
+      "BuzzfeedUSE_Llama": "0.7605170902716915"
+    },
+    {
+      "System": "Generic",
+      "FalseQA_Qwen": "0.5870813674063053",
+      "FalseQA_Llama": "0.6019606035726459",
+      "AVeriTeC_Qwen": "0.7554621848739496",
+      "AVeriTeC_Llama": "0.7724628312863607",
+      "BuzzfeedUSE_Qwen": "0.9307624890446976",
+      "BuzzfeedUSE_Llama": "0.9419368974583698"
+    },
+    {
+      "System": "Rhetorical",
+      "FalseQA_Qwen": "0.6039735127730771",
+      "FalseQA_Llama": "0.6253137801748808",
+      "AVeriTeC_Qwen": "0.7239172592113768",
+      "AVeriTeC_Llama": "0.6623141564318035",
+      "BuzzfeedUSE_Qwen": "0.7609553023663453",
+      "BuzzfeedUSE_Llama": "0.7787028921998247"
+    },
+    {
+      "System": "PCA",
+      "FalseQA_Qwen": "0.5748002632430775",
+      "FalseQA_Llama": "0.5866933625444544",
+      "AVeriTeC_Qwen": "0.686360698125404",
+      "AVeriTeC_Llama": "0.6998707175177763",
+      "BuzzfeedUSE_Qwen": "0.8985539000876425",
+      "BuzzfeedUSE_Llama": "0.9171779141104295"
+    },
+    {
+      "System": "Random 1",
+      "FalseQA_Qwen": "0.5368057982074603",
+      "FalseQA_Llama": "0.5216371661496841",
+      "AVeriTeC_Qwen": "0.6230769230769231",
+      "AVeriTeC_Llama": "0.607175177763413",
+      "BuzzfeedUSE_Qwen": "0.8065293602103418",
+      "BuzzfeedUSE_Llama": "0.6890885188431202"
+    },
+    {
+      "System": "Random 2",
+      "FalseQA_Qwen": "0.5494556141731102",
+      "FalseQA_Llama": "0.5189940170079037",
+      "AVeriTeC_Qwen": "0.6793148028442146",
+      "AVeriTeC_Llama": "0.6670976082740789",
+      "BuzzfeedUSE_Qwen": "0.8584574934268185",
+      "BuzzfeedUSE_Llama": "0.7975460122699386"
+    },
+    {
+      "System": "Random 3",
+      "FalseQA_Qwen": "0.5385893343680129",
+      "FalseQA_Llama": "0.5743672412425589",
+      "AVeriTeC_Qwen": "0.6565610859728507",
+      "AVeriTeC_Llama": "0.6312217194570136",
+      "BuzzfeedUSE_Qwen": "0.567922874671341",
+      "BuzzfeedUSE_Llama": "0.696319018404908"
+    },
+    {
+      "System": "Random 4",
+      "FalseQA_Qwen": "0.5772676311767266",
+      "FalseQA_Llama": "0.5352709281462158",
+      "AVeriTeC_Qwen": "0.6977375565610859",
+      "AVeriTeC_Llama": "0.5980607627666451",
+      "BuzzfeedUSE_Qwen": "0.789439088518843",
+      "BuzzfeedUSE_Llama": "0.8869412795793163"
+    },
+    {
+      "System": "Random 5",
+      "FalseQA_Qwen": "0.572242861032093",
+      "FalseQA_Llama": "0.5379012152483766",
+      "AVeriTeC_Qwen": "0.6462184873949579",
+      "AVeriTeC_Llama": "0.662508080155139",
+      "BuzzfeedUSE_Qwen": "0.49517966695880805",
+      "BuzzfeedUSE_Llama": "0.8562664329535495"
+    },
+    {
+      "System": "Random 6",
+      "FalseQA_Qwen": "0.569957705326385",
+      "FalseQA_Llama": "0.549438464786951",
+      "AVeriTeC_Qwen": "0.6928894634776988",
+      "AVeriTeC_Llama": "0.6504201680672269",
+      "BuzzfeedUSE_Qwen": "0.6560035056967572",
+      "BuzzfeedUSE_Llama": "0.8580192813321648"
+    },
+    {
+      "System": "Random 7",
+      "FalseQA_Qwen": "0.5023633997800591",
+      "FalseQA_Llama": "0.4783907016028245",
+      "AVeriTeC_Qwen": "0.5487394957983194",
+      "AVeriTeC_Llama": "0.6733678086619264",
+      "BuzzfeedUSE_Qwen": "0.7410166520595968",
+      "BuzzfeedUSE_Llama": "0.934487291849255"
+    },
+    {
+      "System": "Random 8",
+      "FalseQA_Qwen": "0.5323898312714769",
+      "FalseQA_Llama": "0.5180786685216586",
+      "AVeriTeC_Qwen": "0.6449256625727214",
+      "AVeriTeC_Llama": "0.6474466709760828",
+      "BuzzfeedUSE_Qwen": "0.6792287467134094",
+      "BuzzfeedUSE_Llama": "0.7239263803680982"
+    },
+    {
+      "System": "Random median",
+      "FalseQA_Qwen": "0.5440224742705615",
+      "FalseQA_Llama": "0.52845404714795",
+      "AVeriTeC_Qwen": "0.6513897866839042",
+      "AVeriTeC_Llama": "0.6489334195216548",
+      "BuzzfeedUSE_Qwen": "0.7101226993865031",
+      "BuzzfeedUSE_Llama": "0.8269062226117441"
+    },
+    {
+      "System": "Lexical-generic",
+      "FalseQA_Qwen": "0.5427030433729412",
+      "FalseQA_Llama": "0.5481629791913636",
+      "AVeriTeC_Qwen": "0.7338720103425986",
+      "AVeriTeC_Llama": "0.7422753716871364",
+      "BuzzfeedUSE_Qwen": "0.9103856266432954",
+      "BuzzfeedUSE_Llama": "0.9364592462751972"
+    },
+    {
+      "System": "Lexical-generic + R",
+      "FalseQA_Qwen": "0.5876387224564781",
+      "FalseQA_Llama": "0.6149769876674478",
+      "AVeriTeC_Qwen": "0.7344537815126051",
+      "AVeriTeC_Llama": "0.7502262443438914",
+      "BuzzfeedUSE_Qwen": "0.8873794916739701",
+      "BuzzfeedUSE_Llama": "0.9020595968448728"
+    },
+    {
+      "System": "Generic + R",
+      "FalseQA_Qwen": "0.6040528286840633",
+      "FalseQA_Llama": "0.6261305196907108",
+      "AVeriTeC_Qwen": "0.748868778280543",
+      "AVeriTeC_Llama": "0.770846800258565",
+      "BuzzfeedUSE_Qwen": "0.9193689745836986",
+      "BuzzfeedUSE_Llama": "0.9314198071866784"
+    },
+    {
+      "System": "Generic + PCA",
+      "FalseQA_Qwen": "0.585375003483469",
+      "FalseQA_Llama": "0.5967386154871819",
+      "AVeriTeC_Qwen": "0.7559146735617324",
+      "AVeriTeC_Llama": "0.7711700064641241",
+      "BuzzfeedUSE_Qwen": "0.9287905346187555",
+      "BuzzfeedUSE_Llama": "0.9268185801928134"
+    }
+  ],
+  "Table_A2_complete_ap.csv": [
+    {
+      "System": "Surface",
+      "FalseQA_Qwen": "0.5030763223160868",
+      "FalseQA_Llama": "0.5030763223160868",
+      "AVeriTeC_Qwen": "0.8039180816033558",
+      "AVeriTeC_Llama": "0.8039180816033558",
+      "BuzzfeedUSE_Qwen": "0.0827382327146535",
+      "BuzzfeedUSE_Llama": "0.0827382327146535"
+    },
+    {
+      "System": "TF-IDF",
+      "FalseQA_Qwen": "0.50304612489057",
+      "FalseQA_Llama": "0.50304612489057",
+      "AVeriTeC_Qwen": "0.8375437016664419",
+      "AVeriTeC_Llama": "0.8375437016664419",
+      "BuzzfeedUSE_Qwen": "0.30053127412296426",
+      "BuzzfeedUSE_Llama": "0.30053127412296426"
+    },
+    {
+      "System": "Generic",
+      "FalseQA_Qwen": "0.5607528047250271",
+      "FalseQA_Llama": "0.5716626169036588",
+      "AVeriTeC_Qwen": "0.9148914309413237",
+      "AVeriTeC_Llama": "0.9310274582550091",
+      "BuzzfeedUSE_Qwen": "0.43579184385844094",
+      "BuzzfeedUSE_Llama": "0.5899179736192114"
+    },
+    {
+      "System": "Rhetorical",
+      "FalseQA_Qwen": "0.577951294430096",
+      "FalseQA_Llama": "0.6099375096648987",
+      "AVeriTeC_Qwen": "0.9005524415037527",
+      "AVeriTeC_Llama": "0.8755327960757765",
+      "BuzzfeedUSE_Qwen": "0.13671213878959376",
+      "BuzzfeedUSE_Llama": "0.17205765453047475"
+    },
+    {
+      "System": "PCA",
+      "FalseQA_Qwen": "0.5466201105053153",
+      "FalseQA_Llama": "0.5530190733019161",
+      "AVeriTeC_Qwen": "0.8778581271399973",
+      "AVeriTeC_Llama": "0.897702594063031",
+      "BuzzfeedUSE_Qwen": "0.32862916875122605",
+      "BuzzfeedUSE_Llama": "0.43338140826152355"
+    },
+    {
+      "System": "Random 1",
+      "FalseQA_Qwen": "0.529333666148559",
+      "FalseQA_Llama": "0.5261644085998224",
+      "AVeriTeC_Qwen": "0.8455508408908714",
+      "AVeriTeC_Llama": "0.864235781391166",
+      "BuzzfeedUSE_Qwen": "0.3227626252553808",
+      "BuzzfeedUSE_Llama": "0.09232595862554678"
+    },
+    {
+      "System": "Random 2",
+      "FalseQA_Qwen": "0.5315049580712631",
+      "FalseQA_Llama": "0.5158131077969943",
+      "AVeriTeC_Qwen": "0.8566586750307184",
+      "AVeriTeC_Llama": "0.8876801722295369",
+      "BuzzfeedUSE_Qwen": "0.32147132283610325",
+      "BuzzfeedUSE_Llama": "0.3161292113528763"
+    },
+    {
+      "System": "Random 3",
+      "FalseQA_Qwen": "0.5376572200664891",
+      "FalseQA_Llama": "0.5520551072900854",
+      "AVeriTeC_Qwen": "0.8749950657424541",
+      "AVeriTeC_Llama": "0.8739442352526177",
+      "BuzzfeedUSE_Qwen": "0.06788831488166068",
+      "BuzzfeedUSE_Llama": "0.14194404349973325"
+    },
+    {
+      "System": "Random 4",
+      "FalseQA_Qwen": "0.5613018413433994",
+      "FalseQA_Llama": "0.5259409755093442",
+      "AVeriTeC_Qwen": "0.8840912615589643",
+      "AVeriTeC_Llama": "0.8479748496810369",
+      "BuzzfeedUSE_Qwen": "0.25679206369457735",
+      "BuzzfeedUSE_Llama": "0.20157296905734917"
+    },
+    {
+      "System": "Random 5",
+      "FalseQA_Qwen": "0.5511520863357356",
+      "FalseQA_Llama": "0.5404143064269763",
+      "AVeriTeC_Qwen": "0.8732823883796346",
+      "AVeriTeC_Llama": "0.8622711134326866",
+      "BuzzfeedUSE_Qwen": "0.04365608345594056",
+      "BuzzfeedUSE_Llama": "0.19919118141885447"
+    },
+    {
+      "System": "Random 6",
+      "FalseQA_Qwen": "0.552413756863126",
+      "FalseQA_Llama": "0.5397902311920193",
+      "AVeriTeC_Qwen": "0.8862772331343955",
+      "AVeriTeC_Llama": "0.8648700925071846",
+      "BuzzfeedUSE_Qwen": "0.08339580281194936",
+      "BuzzfeedUSE_Llama": "0.33123740230899396"
+    },
+    {
+      "System": "Random 7",
+      "FalseQA_Qwen": "0.5001034432966729",
+      "FalseQA_Llama": "0.4820267588609921",
+      "AVeriTeC_Qwen": "0.8139956924598656",
+      "AVeriTeC_Llama": "0.8862059322560345",
+      "BuzzfeedUSE_Qwen": "0.23193586422948187",
+      "BuzzfeedUSE_Llama": "0.33759434845968894"
+    },
+    {
+      "System": "Random 8",
+      "FalseQA_Qwen": "0.5230518063197376",
+      "FalseQA_Llama": "0.5201570745605307",
+      "AVeriTeC_Qwen": "0.8757211073421672",
+      "AVeriTeC_Llama": "0.8681460378862047",
+      "BuzzfeedUSE_Qwen": "0.12492439283613936",
+      "BuzzfeedUSE_Llama": "0.11050867423022821"
+    },
+    {
+      "System": "Lexical-generic",
+      "FalseQA_Qwen": "0.5346209929107564",
+      "FalseQA_Llama": "0.5373469810505358",
+      "AVeriTeC_Qwen": "0.8942426415830111",
+      "AVeriTeC_Llama": "0.9024096221631457",
+      "BuzzfeedUSE_Qwen": "0.2471598116921898",
+      "BuzzfeedUSE_Llama": "0.3940561929893637"
+    },
+    {
+      "System": "Lexical-generic + R",
+      "FalseQA_Qwen": "0.5687594677371252",
+      "FalseQA_Llama": "0.597672441322169",
+      "AVeriTeC_Qwen": "0.8949337842868931",
+      "AVeriTeC_Llama": "0.9063075052634285",
+      "BuzzfeedUSE_Qwen": "0.23357456653437925",
+      "BuzzfeedUSE_Llama": "0.35812208692123704"
+    },
+    {
+      "System": "Generic + R",
+      "FalseQA_Qwen": "0.5785962532028482",
+      "FalseQA_Llama": "0.5980071333509054",
+      "AVeriTeC_Qwen": "0.911289289653676",
+      "AVeriTeC_Llama": "0.9291524143895972",
+      "BuzzfeedUSE_Qwen": "0.41291415406519216",
+      "BuzzfeedUSE_Llama": "0.5371428733436694"
+    },
+    {
+      "System": "Generic + PCA",
+      "FalseQA_Qwen": "0.5583530854613745",
+      "FalseQA_Llama": "0.5656729357664332",
+      "AVeriTeC_Qwen": "0.9158682507276064",
+      "AVeriTeC_Llama": "0.9305630737516112",
+      "BuzzfeedUSE_Qwen": "0.4368082511535653",
+      "BuzzfeedUSE_Llama": "0.6105660266686036"
+    }
+  ],
+  "Table_5_veracity_development.csv": [
+    {
+      "Evaluation": "AVeriTeC_factchecker_domain_CV",
+      "Model": "Llama",
+      "TF-IDF": "0.621812337145895",
+      "Random median": "0.6573963782793153",
+      "PCA": "0.7103903773654386",
+      "Generic": "0.7648677384774427",
+      "Rhetorical": "0.6775432702001982"
+    },
+    {
+      "Evaluation": "AVeriTeC_group_CV",
+      "Model": "Llama",
+      "TF-IDF": "0.6881563290674542",
+      "Random median": "0.707331486896436",
+      "PCA": "0.7615928402690288",
+      "Generic": "0.8167305713310079",
+      "Rhetorical": "0.7151859043015026"
+    },
+    {
+      "Evaluation": "BuzzfeedUSE_publisher_proxy_CV",
+      "Model": "Llama",
+      "TF-IDF": "0.6547540364302434",
+      "Random median": "0.5641628478600392",
+      "PCA": "0.6796414934732575",
+      "Generic": "0.7916714683065738",
+      "Rhetorical": "0.6971477010239104"
+    },
+    {
+      "Evaluation": "CREPE_to_AVeriTeC",
+      "Model": "Llama",
+      "TF-IDF": "0.5190844007339981",
+      "Random median": "0.4690943440570566",
+      "PCA": "0.4965266164679509",
+      "Generic": "0.43448480027479736",
+      "Rhetorical": "0.4938012420114438"
+    },
+    {
+      "Evaluation": "FalseQA_to_AVeriTeC",
+      "Model": "Llama",
+      "TF-IDF": "0.4675079320599853",
+      "Random median": "0.5634451806521013",
+      "PCA": "0.6115821634863098",
+      "Generic": "0.6646184927730121",
+      "Rhetorical": "0.5522273043651188"
+    },
+    {
+      "Evaluation": "AVeriTeC_factchecker_domain_CV",
+      "Model": "Qwen",
+      "TF-IDF": "0.621812337145895",
+      "Random median": "0.6074409268293022",
+      "PCA": "0.6836829793040579",
+      "Generic": "0.7168051778640031",
+      "Rhetorical": "0.6440886856646683"
+    },
+    {
+      "Evaluation": "AVeriTeC_group_CV",
+      "Model": "Qwen",
+      "TF-IDF": "0.6881563290674542",
+      "Random median": "0.6666715566360428",
+      "PCA": "0.7397788179929118",
+      "Generic": "0.7726333228055741",
+      "Rhetorical": "0.6972279263771649"
+    },
+    {
+      "Evaluation": "BuzzfeedUSE_publisher_proxy_CV",
+      "Model": "Qwen",
+      "TF-IDF": "0.6547540364302434",
+      "Random median": "0.5864491326606004",
+      "PCA": "0.721115528264858",
+      "Generic": "0.7195234446487315",
+      "Rhetorical": "0.6589861271078497"
+    },
+    {
+      "Evaluation": "CREPE_to_AVeriTeC",
+      "Model": "Qwen",
+      "TF-IDF": "0.5190844007339981",
+      "Random median": "0.4943029278566715",
+      "PCA": "0.5100472759814512",
+      "Generic": "0.45608892946568197",
+      "Rhetorical": "0.4769427897348748"
+    },
+    {
+      "Evaluation": "FalseQA_to_AVeriTeC",
+      "Model": "Qwen",
+      "TF-IDF": "0.4675079320599853",
+      "Random median": "0.5362027353177796",
+      "PCA": "0.6121765030236741",
+      "Generic": "0.6616467950861905",
+      "Rhetorical": "0.5498883636002061"
+    }
+  ]
+}

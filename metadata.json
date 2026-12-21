@@ -1,0 +1,15 @@
+{
+  "title": "Rhetorical subspace kernels for detecting false premises and fake news with large language models",
+  "repository": "rhetorical-subspace-kernels",
+  "version": "v1.0",
+  "software_licence": "MIT",
+  "companion_archive": "rhetorical-subspace-kernels-data-v1.zip",
+  "primary_joint_criterion_met": false,
+  "verification_scope": "Numerical verification of predictions, statistical distributions and synthetic direction distances; regeneration of main tables and figures.",
+  "original_input_scope": "Representation extraction and classifier fitting using supplied probe parameters; full GPU validation not performed.",
+  "synthetic_corpus_source": {
+    "doi": "https://doi.org/10.5281/zenodo.23955080",
+    "download_url": "https://zenodo.org/records/23955080/files/fgp-distortion.zip?download=1",
+    "sha256": "bacf8d614096512afc20c5786bcf7b4bc233d6c6f2c8c0e212dde1c6daf14c2b"
+  }
+}

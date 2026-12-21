@@ -1,0 +1,29 @@
+{
+  "Qwen": {
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "hidden_states": [
+      9,
+      18,
+      27
+    ]
+  },
+  "Llama": {
+    "repository": "positron-ai/Llama-3.1-8B-Instruct",
+    "revision": "497df6e66b191dabfe15ccb5e1de5e84c7492a09",
+    "hidden_states": [
+      8,
+      16,
+      24
+    ]
+  },
+  "hidden_size": 4096,
+  "pooling": [
+    "last",
+    "mean",
+    "last5",
+    "last10"
+  ],
+  "rank": 6,
+  "random_controls": 8
+}

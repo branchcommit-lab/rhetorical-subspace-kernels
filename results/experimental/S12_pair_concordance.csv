@@ -1,0 +1,15 @@
+model,system,candidate_pairs,pair_concordance,posthoc_descriptive,official_pair_identity_verified
+Qwen,rhetorical,683,0.746705710102489,True,False
+Qwen,generic,683,0.718887262079063,True,False
+Qwen,PCA,683,0.6998535871156661,True,False
+Qwen,TFIDF,683,0.48316251830161056,True,False
+Qwen,generic_plus_rhetorical,683,0.7569546120058566,True,False
+Qwen,lexical_generic,683,0.6398243045387995,True,False
+Qwen,lexical_generic_plus_rhetorical,683,0.7349926793557833,True,False
+Llama,rhetorical,683,0.7379209370424598,True,False
+Llama,generic,683,0.7218155197657394,True,False
+Llama,PCA,683,0.7247437774524158,True,False
+Llama,TFIDF,683,0.48316251830161056,True,False
+Llama,generic_plus_rhetorical,683,0.7540263543191801,True,False
+Llama,lexical_generic,683,0.6500732064421669,True,False
+Llama,lexical_generic_plus_rhetorical,683,0.7452415812591509,True,False

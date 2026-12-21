@@ -1,0 +1,5 @@
+model,system,comparator,matched_checkpoints,positive,negative,zero,mean_interaction,median_interaction,minimum_interaction,maximum_interaction,independent_replications
+Llama,rhetorical,PCA,16,13,3,0,0.040744781494140625,0.03924560546875,-0.1617431640625,0.22235107421875,False
+Llama,rhetorical,generic,16,14,2,0,0.07529449462890625,0.082275390625,-0.0552978515625,0.17694091796875,False
+Qwen,rhetorical,PCA,16,14,2,0,0.062473297119140625,0.0596923828125,-0.0208740234375,0.16943359375,False
+Qwen,rhetorical,generic,16,16,0,0,0.07073974609375,0.069122314453125,0.0054931640625,0.155517578125,False

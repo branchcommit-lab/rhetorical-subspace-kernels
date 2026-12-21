@@ -1,0 +1,9 @@
+model,system,valid_leave_one_domain_out_evaluations,minimum_AUROC,maximum_AUROC,posthoc_descriptive
+Qwen,generic,9,0.7786720321931588,0.9481770833333333,True
+Qwen,rhetorical,9,0.7142857142857143,0.8089285714285714,True
+Qwen,PCA,9,0.7122736418511066,0.9326030007144559,True
+Qwen,generic_plus_rhetorical,9,0.767605633802817,0.9450520833333333,True
+Llama,generic,9,0.8088531187122737,0.9714285714285715,True
+Llama,rhetorical,9,0.7541666666666667,0.8738095238095238,True
+Llama,PCA,9,0.7474849094567404,0.93515625,True
+Llama,generic_plus_rhetorical,9,0.795774647887324,0.9678571428571429,True

@@ -1,0 +1,11 @@
+population,model,records,groups,systems,receipt_verified,labels_verified,AUROC_reconstructed,bootstrap_unit
+FalseQA,Qwen,1366,683,17,True,True,True,dependency_group
+FalseQA,Llama,1366,683,17,True,True,True,dependency_group
+AVeriTeC,Qwen,303,303,17,True,True,True,dependency_group
+AVeriTeC,Llama,303,303,17,True,True,True,dependency_group
+BuzzfeedUSE,Qwen,340,340,17,True,True,True,dependency_group
+BuzzfeedUSE,Llama,340,340,17,True,True,True,dependency_group
+CREPE_to_FalseQA,Qwen,256,128,11,True,True,True,dependency_group
+CREPE_to_FalseQA,Llama,256,128,11,True,True,True,dependency_group
+FalseQA_to_CREPE,Qwen,256,256,11,True,True,True,dependency_group
+FalseQA_to_CREPE,Llama,256,256,11,True,True,True,dependency_group

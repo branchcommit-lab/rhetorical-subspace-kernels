@@ -1,0 +1,9 @@
+model,population_A,population_B,shared_record_keys,shared_group_keys,shared_normalised_texts,text_hashes_A,text_hashes_B,independence_proven
+Qwen,FalseQA,AVeriTeC,0,0,0,0,0,False
+Qwen,FalseQA,BuzzfeedUSE,0,0,0,0,0,False
+Qwen,AVeriTeC,BuzzfeedUSE,0,0,0,0,0,False
+Llama,FalseQA,AVeriTeC,0,0,0,0,0,False
+Llama,FalseQA,BuzzfeedUSE,0,0,0,0,0,False
+Llama,AVeriTeC,BuzzfeedUSE,0,0,0,0,0,False
+Qwen,CREPE_to_FalseQA,FalseQA_to_CREPE,0,0,0,0,0,False
+Llama,CREPE_to_FalseQA,FalseQA_to_CREPE,0,0,0,0,0,False

@@ -1,0 +1,11 @@
+population,model,records,identity_covered,raw_text_covered,supplied_hash_covered,coverage_fraction,fields
+FalseQA,Qwen,1366,1366,1366,0,1.0,"{""input_text"": 1366}"
+AVeriTeC,Qwen,303,303,303,0,1.0,"{""input_text"": 303}"
+BuzzfeedUSE,Qwen,340,340,340,0,1.0,"{""input_text"": 340}"
+CREPE_to_FalseQA,Qwen,256,256,0,256,1.0,"{""text_sha256"": 256}"
+FalseQA_to_CREPE,Qwen,256,256,0,256,1.0,"{""text_sha256"": 256}"
+FalseQA,Llama,1366,1366,1366,0,1.0,"{""input_text"": 1366}"
+AVeriTeC,Llama,303,303,303,0,1.0,"{""input_text"": 303}"
+BuzzfeedUSE,Llama,340,340,340,0,1.0,"{""input_text"": 340}"
+CREPE_to_FalseQA,Llama,256,256,0,256,1.0,"{""text_sha256"": 256}"
+FalseQA_to_CREPE,Llama,256,256,0,256,1.0,"{""text_sha256"": 256}"

@@ -1,0 +1,1814 @@
+[
+  {
+    "model": "Qwen",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 1.0,
+    "records": 256,
+    "dependency_groups": 128,
+    "group_composition": {
+      "1:1": 128
+    },
+    "bootstrap_seed": 1199552668,
+    "bootstrap_weight_sha256": "58e82f64deb28cca593643a472aaa9611deecc2b7e80c6dcae1613dacf7154af",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.6209716796875,
+        "bootstrap_standard_error": 0.016242943857551602,
+        "descriptive_percentile_95_interval": [
+          0.59149169921875,
+          0.6541152954101562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.5809326171875,
+        "bootstrap_standard_error": 0.01830755448908888,
+        "descriptive_percentile_95_interval": [
+          0.54595947265625,
+          0.61822509765625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.56488037109375,
+        "bootstrap_standard_error": 0.015816159211531303,
+        "descriptive_percentile_95_interval": [
+          0.53546142578125,
+          0.5978424072265625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.526763916015625,
+        "bootstrap_standard_error": 0.017304961525811367,
+        "descriptive_percentile_95_interval": [
+          0.49359130859375,
+          0.561614990234375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.515625,
+        "bootstrap_standard_error": 0.017485316448415483,
+        "descriptive_percentile_95_interval": [
+          0.48217620849609377,
+          0.5501129150390625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.57806396484375,
+        "bootstrap_standard_error": 0.0200646852488651,
+        "descriptive_percentile_95_interval": [
+          0.53851318359375,
+          0.6190231323242187
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.5775146484375,
+        "bootstrap_standard_error": 0.01998956782159457,
+        "descriptive_percentile_95_interval": [
+          0.5391830444335938,
+          0.61846923828125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.478271484375,
+        "bootstrap_standard_error": 0.018554886042478028,
+        "descriptive_percentile_95_interval": [
+          0.4410369873046875,
+          0.51373291015625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.50689697265625,
+        "bootstrap_standard_error": 0.021455346368390037,
+        "descriptive_percentile_95_interval": [
+          0.46533050537109377,
+          0.5491943359375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.521484375,
+        "bootstrap_standard_error": 0.020686513865488566,
+        "descriptive_percentile_95_interval": [
+          0.48089599609375,
+          0.5608627319335936
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.4656982421875,
+        "bootstrap_standard_error": 0.021407651510675297,
+        "descriptive_percentile_95_interval": [
+          0.42308807373046875,
+          0.50628662109375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.53564453125,
+        "bootstrap_standard_error": 0.02024257267727272,
+        "descriptive_percentile_95_interval": [
+          0.49456634521484377,
+          0.5745254516601562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.51873779296875,
+        "bootstrap_standard_error": 0.02062351896575611,
+        "descriptive_percentile_95_interval": [
+          0.4782073974609375,
+          0.56011962890625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.51025390625,
+        "bootstrap_standard_error": 0.02084506827489563,
+        "descriptive_percentile_95_interval": [
+          0.46960296630859377,
+          0.5508438110351562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.514495849609375,
+        "bootstrap_standard_error": 0.010452518847558394,
+        "descriptive_percentile_95_interval": [
+          0.49249114990234377,
+          0.5335411071777343
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": 0.0400390625,
+        "bootstrap_standard_error": 0.01715741148997647,
+        "descriptive_percentile_95_interval": [
+          0.0072006225585937505,
+          0.07409820556640623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.05609130859375,
+        "bootstrap_standard_error": 0.016324080166284227,
+        "descriptive_percentile_95_interval": [
+          0.02526397705078125,
+          0.089111328125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.094207763671875,
+        "bootstrap_standard_error": 0.021366224284859025,
+        "descriptive_percentile_95_interval": [
+          0.05398406982421875,
+          0.13653640747070311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.1053466796875,
+        "bootstrap_standard_error": 0.021316529710117566,
+        "descriptive_percentile_95_interval": [
+          0.0648773193359375,
+          0.1483154296875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.04290771484375,
+        "bootstrap_standard_error": 0.019113544300419772,
+        "descriptive_percentile_95_interval": [
+          0.00628662109375,
+          0.08130035400390623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.106475830078125,
+        "bootstrap_standard_error": 0.01727196720488588,
+        "descriptive_percentile_95_interval": [
+          0.07626190185546874,
+          0.14404373168945311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 10.0,
+    "records": 256,
+    "dependency_groups": 128,
+    "group_composition": {
+      "1:1": 128
+    },
+    "bootstrap_seed": 1199552668,
+    "bootstrap_weight_sha256": "58e82f64deb28cca593643a472aaa9611deecc2b7e80c6dcae1613dacf7154af",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.609375,
+        "bootstrap_standard_error": 0.016771103412149397,
+        "descriptive_percentile_95_interval": [
+          0.5780624389648438,
+          0.6454498291015625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.6083984375,
+        "bootstrap_standard_error": 0.01789223433842974,
+        "descriptive_percentile_95_interval": [
+          0.5748870849609375,
+          0.6455078125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.53692626953125,
+        "bootstrap_standard_error": 0.01928557487169297,
+        "descriptive_percentile_95_interval": [
+          0.4989013671875,
+          0.5756851196289062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.523101806640625,
+        "bootstrap_standard_error": 0.017420503238711103,
+        "descriptive_percentile_95_interval": [
+          0.48962249755859377,
+          0.5575584411621093
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.513916015625,
+        "bootstrap_standard_error": 0.017838934456781683,
+        "descriptive_percentile_95_interval": [
+          0.48004150390625,
+          0.5493179321289062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.5963134765625,
+        "bootstrap_standard_error": 0.01920047142895869,
+        "descriptive_percentile_95_interval": [
+          0.5595703125,
+          0.6349517822265625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.55419921875,
+        "bootstrap_standard_error": 0.01856980157027555,
+        "descriptive_percentile_95_interval": [
+          0.5181228637695312,
+          0.59136962890625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.4713134765625,
+        "bootstrap_standard_error": 0.018571799292170982,
+        "descriptive_percentile_95_interval": [
+          0.43334808349609377,
+          0.506591796875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.5289306640625,
+        "bootstrap_standard_error": 0.02226725738361726,
+        "descriptive_percentile_95_interval": [
+          0.4852294921875,
+          0.5728775024414062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.51934814453125,
+        "bootstrap_standard_error": 0.019720258697516646,
+        "descriptive_percentile_95_interval": [
+          0.4812591552734375,
+          0.5588394165039062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.50201416015625,
+        "bootstrap_standard_error": 0.02196280496321483,
+        "descriptive_percentile_95_interval": [
+          0.45885772705078126,
+          0.54449462890625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.5594482421875,
+        "bootstrap_standard_error": 0.02030360488789686,
+        "descriptive_percentile_95_interval": [
+          0.52130126953125,
+          0.59954833984375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.5128173828125,
+        "bootstrap_standard_error": 0.021379480228776993,
+        "descriptive_percentile_95_interval": [
+          0.46996612548828126,
+          0.5551162719726562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.4969482421875,
+        "bootstrap_standard_error": 0.021039961604396525,
+        "descriptive_percentile_95_interval": [
+          0.456298828125,
+          0.5394943237304687
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.516082763671875,
+        "bootstrap_standard_error": 0.010702783022885715,
+        "descriptive_percentile_95_interval": [
+          0.4957275390625,
+          0.5386054992675782
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": 0.0009765625,
+        "bootstrap_standard_error": 0.0197466512370864,
+        "descriptive_percentile_95_interval": [
+          -0.0377197265625,
+          0.03973388671875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.07244873046875,
+        "bootstrap_standard_error": 0.020717017340611547,
+        "descriptive_percentile_95_interval": [
+          0.03356781005859375,
+          0.11456298828125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.086273193359375,
+        "bootstrap_standard_error": 0.022606311468480685,
+        "descriptive_percentile_95_interval": [
+          0.0451873779296875,
+          0.13299636840820311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.095458984375,
+        "bootstrap_standard_error": 0.02387411816515747,
+        "descriptive_percentile_95_interval": [
+          0.05023040771484375,
+          0.14300842285156246
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.0130615234375,
+        "bootstrap_standard_error": 0.02184161455903431,
+        "descriptive_percentile_95_interval": [
+          -0.02880859375,
+          0.057315063476562456
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.093292236328125,
+        "bootstrap_standard_error": 0.019082526007029577,
+        "descriptive_percentile_95_interval": [
+          0.056849670410156254,
+          0.132110595703125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 1.0,
+    "records": 256,
+    "dependency_groups": 128,
+    "group_composition": {
+      "1:1": 128
+    },
+    "bootstrap_seed": 1199552668,
+    "bootstrap_weight_sha256": "58e82f64deb28cca593643a472aaa9611deecc2b7e80c6dcae1613dacf7154af",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.62158203125,
+        "bootstrap_standard_error": 0.01917947819904863,
+        "descriptive_percentile_95_interval": [
+          0.585205078125,
+          0.6608901977539062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.5738525390625,
+        "bootstrap_standard_error": 0.016660794579940102,
+        "descriptive_percentile_95_interval": [
+          0.54302978515625,
+          0.60772705078125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.57843017578125,
+        "bootstrap_standard_error": 0.01679705851976131,
+        "descriptive_percentile_95_interval": [
+          0.5475448608398438,
+          0.6120025634765625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.526763916015625,
+        "bootstrap_standard_error": 0.017304961525811367,
+        "descriptive_percentile_95_interval": [
+          0.49359130859375,
+          0.561614990234375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.515625,
+        "bootstrap_standard_error": 0.017485316448415483,
+        "descriptive_percentile_95_interval": [
+          0.48217620849609377,
+          0.5501129150390625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.584716796875,
+        "bootstrap_standard_error": 0.01992923660752294,
+        "descriptive_percentile_95_interval": [
+          0.5480331420898438,
+          0.6243988037109374
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.4581298828125,
+        "bootstrap_standard_error": 0.019453362610081477,
+        "descriptive_percentile_95_interval": [
+          0.41967620849609377,
+          0.49560699462890623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.5118408203125,
+        "bootstrap_standard_error": 0.018952736698669922,
+        "descriptive_percentile_95_interval": [
+          0.47387542724609377,
+          0.5490158081054687
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.51617431640625,
+        "bootstrap_standard_error": 0.020866659133784077,
+        "descriptive_percentile_95_interval": [
+          0.47540283203125,
+          0.5573150634765625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.49151611328125,
+        "bootstrap_standard_error": 0.02033926270506211,
+        "descriptive_percentile_95_interval": [
+          0.45263671875,
+          0.5311279296875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.55950927734375,
+        "bootstrap_standard_error": 0.01882981664612332,
+        "descriptive_percentile_95_interval": [
+          0.5233139038085938,
+          0.5968643188476562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.58074951171875,
+        "bootstrap_standard_error": 0.021112865651312714,
+        "descriptive_percentile_95_interval": [
+          0.5396102905273438,
+          0.6229263305664062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.48638916015625,
+        "bootstrap_standard_error": 0.021127799948342726,
+        "descriptive_percentile_95_interval": [
+          0.44567718505859377,
+          0.5283203125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.5159912109375,
+        "bootstrap_standard_error": 0.020261917154619023,
+        "descriptive_percentile_95_interval": [
+          0.47527923583984377,
+          0.5555435180664062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.513916015625,
+        "bootstrap_standard_error": 0.01042772757012366,
+        "descriptive_percentile_95_interval": [
+          0.4908447265625,
+          0.5322273254394532
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": 0.0477294921875,
+        "bootstrap_standard_error": 0.017844244441712422,
+        "descriptive_percentile_95_interval": [
+          0.012754821777343751,
+          0.08294677734375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.04315185546875,
+        "bootstrap_standard_error": 0.018715819203932046,
+        "descriptive_percentile_95_interval": [
+          0.0073226928710937505,
+          0.0804443359375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.094818115234375,
+        "bootstrap_standard_error": 0.02227888131952864,
+        "descriptive_percentile_95_interval": [
+          0.0520904541015625,
+          0.13919372558593746
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.10595703125,
+        "bootstrap_standard_error": 0.02371839389271818,
+        "descriptive_percentile_95_interval": [
+          0.06036224365234375,
+          0.15411376953125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.036865234375,
+        "bootstrap_standard_error": 0.019051154200444616,
+        "descriptive_percentile_95_interval": [
+          -0.0009765625,
+          0.07379302978515623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.107666015625,
+        "bootstrap_standard_error": 0.021442530387383286,
+        "descriptive_percentile_95_interval": [
+          0.06936492919921874,
+          0.15307693481445311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_CREPE_to_expanded_FalseQA",
+    "C": 10.0,
+    "records": 256,
+    "dependency_groups": 128,
+    "group_composition": {
+      "1:1": 128
+    },
+    "bootstrap_seed": 1199552668,
+    "bootstrap_weight_sha256": "58e82f64deb28cca593643a472aaa9611deecc2b7e80c6dcae1613dacf7154af",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.61016845703125,
+        "bootstrap_standard_error": 0.02194854184355881,
+        "descriptive_percentile_95_interval": [
+          0.5682968139648438,
+          0.6535659790039062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.58514404296875,
+        "bootstrap_standard_error": 0.018320565117948343,
+        "descriptive_percentile_95_interval": [
+          0.549560546875,
+          0.6226226806640625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.5589599609375,
+        "bootstrap_standard_error": 0.018313420910885517,
+        "descriptive_percentile_95_interval": [
+          0.52362060546875,
+          0.5957046508789062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.523101806640625,
+        "bootstrap_standard_error": 0.017420503238711103,
+        "descriptive_percentile_95_interval": [
+          0.48962249755859377,
+          0.5575584411621093
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.513916015625,
+        "bootstrap_standard_error": 0.017838934456781683,
+        "descriptive_percentile_95_interval": [
+          0.48004150390625,
+          0.5493179321289062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.5966796875,
+        "bootstrap_standard_error": 0.02012853582203526,
+        "descriptive_percentile_95_interval": [
+          0.5584091186523438,
+          0.6364166259765625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.4710693359375,
+        "bootstrap_standard_error": 0.017829913584980525,
+        "descriptive_percentile_95_interval": [
+          0.4354248046875,
+          0.5056228637695311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.51763916015625,
+        "bootstrap_standard_error": 0.018881527214501,
+        "descriptive_percentile_95_interval": [
+          0.48028411865234377,
+          0.5545669555664062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.51617431640625,
+        "bootstrap_standard_error": 0.020255094615430624,
+        "descriptive_percentile_95_interval": [
+          0.47796630859375,
+          0.5574371337890625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.45916748046875,
+        "bootstrap_standard_error": 0.01746851748945306,
+        "descriptive_percentile_95_interval": [
+          0.42443695068359377,
+          0.4931640625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.52496337890625,
+        "bootstrap_standard_error": 0.01689422197686968,
+        "descriptive_percentile_95_interval": [
+          0.4920623779296875,
+          0.558349609375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.6009521484375,
+        "bootstrap_standard_error": 0.022333582493822952,
+        "descriptive_percentile_95_interval": [
+          0.5584075927734375,
+          0.64447021484375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.51513671875,
+        "bootstrap_standard_error": 0.020434174630875684,
+        "descriptive_percentile_95_interval": [
+          0.47546234130859377,
+          0.5556045532226562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.49346923828125,
+        "bootstrap_standard_error": 0.020269659433570276,
+        "descriptive_percentile_95_interval": [
+          0.4541015625,
+          0.53387451171875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.515655517578125,
+        "bootstrap_standard_error": 0.009830741153048305,
+        "descriptive_percentile_95_interval": [
+          0.4892265319824219,
+          0.5277412414550782
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": 0.0250244140625,
+        "bootstrap_standard_error": 0.02436158232740159,
+        "descriptive_percentile_95_interval": [
+          -0.02313385009765625,
+          0.07177886962890623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.05120849609375,
+        "bootstrap_standard_error": 0.025932399806551962,
+        "descriptive_percentile_95_interval": [
+          0.0020751953125,
+          0.10247955322265623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.087066650390625,
+        "bootstrap_standard_error": 0.025340553717320448,
+        "descriptive_percentile_95_interval": [
+          0.036920928955078126,
+          0.13604812622070311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.09625244140625,
+        "bootstrap_standard_error": 0.026712740399058323,
+        "descriptive_percentile_95_interval": [
+          0.04467620849609375,
+          0.14959716796875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.01348876953125,
+        "bootstrap_standard_error": 0.02542934273724826,
+        "descriptive_percentile_95_interval": [
+          -0.03772125244140625,
+          0.06262359619140623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.094512939453125,
+        "bootstrap_standard_error": 0.023710088201436316,
+        "descriptive_percentile_95_interval": [
+          0.055816650390625,
+          0.14926223754882811
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 1.0,
+    "records": 256,
+    "dependency_groups": 256,
+    "group_composition": {
+      "0:1": 128,
+      "1:0": 128
+    },
+    "bootstrap_seed": 3677075098,
+    "bootstrap_weight_sha256": "5322afc1a4c2fdd0a88fa2af758d6d1d5814788e29a340724d417b770bc6c6b6",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.60986328125,
+        "bootstrap_standard_error": 0.034366385655824554,
+        "descriptive_percentile_95_interval": [
+          0.5429672241210938,
+          0.6765762329101562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.67279052734375,
+        "bootstrap_standard_error": 0.03338082512494636,
+        "descriptive_percentile_95_interval": [
+          0.6071762084960938,
+          0.739013671875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.68548583984375,
+        "bootstrap_standard_error": 0.03310354510570022,
+        "descriptive_percentile_95_interval": [
+          0.6210220336914063,
+          0.7493301391601562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.606536865234375,
+        "bootstrap_standard_error": 0.035435212865832455,
+        "descriptive_percentile_95_interval": [
+          0.5371063232421875,
+          0.6760902404785156
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.52392578125,
+        "bootstrap_standard_error": 0.035738577218343386,
+        "descriptive_percentile_95_interval": [
+          0.45245361328125,
+          0.5938125610351562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.6356201171875,
+        "bootstrap_standard_error": 0.03467650666926844,
+        "descriptive_percentile_95_interval": [
+          0.5678695678710938,
+          0.7042236328125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.56378173828125,
+        "bootstrap_standard_error": 0.03640491692400927,
+        "descriptive_percentile_95_interval": [
+          0.495361328125,
+          0.6366607666015625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.5135498046875,
+        "bootstrap_standard_error": 0.036554364025873615,
+        "descriptive_percentile_95_interval": [
+          0.44170684814453126,
+          0.5855178833007811
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.569091796875,
+        "bootstrap_standard_error": 0.0362406357301969,
+        "descriptive_percentile_95_interval": [
+          0.49712677001953126,
+          0.6399566650390625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.5440673828125,
+        "bootstrap_standard_error": 0.03554002542921836,
+        "descriptive_percentile_95_interval": [
+          0.47399749755859377,
+          0.6146881103515625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.45806884765625,
+        "bootstrap_standard_error": 0.03599437914484118,
+        "descriptive_percentile_95_interval": [
+          0.3876312255859375,
+          0.5291152954101562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.58447265625,
+        "bootstrap_standard_error": 0.03544145818052826,
+        "descriptive_percentile_95_interval": [
+          0.5152511596679688,
+          0.6542373657226562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.47039794921875,
+        "bootstrap_standard_error": 0.035934512261943496,
+        "descriptive_percentile_95_interval": [
+          0.3995361328125,
+          0.5410781860351562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.55877685546875,
+        "bootstrap_standard_error": 0.03585977822524065,
+        "descriptive_percentile_95_interval": [
+          0.48784942626953126,
+          0.6284805297851562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.551422119140625,
+        "bootstrap_standard_error": 0.022213463937297496,
+        "descriptive_percentile_95_interval": [
+          0.4982902526855469,
+          0.5837715148925782
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": -0.06292724609375,
+        "bootstrap_standard_error": 0.026317618067278437,
+        "descriptive_percentile_95_interval": [
+          -0.1165771484375,
+          -0.011715698242187544
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": -0.07562255859375,
+        "bootstrap_standard_error": 0.028137956393049404,
+        "descriptive_percentile_95_interval": [
+          -0.1313568115234375,
+          -0.020993041992187544
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.003326416015625,
+        "bootstrap_standard_error": 0.04687353458129601,
+        "descriptive_percentile_95_interval": [
+          -0.08691864013671875,
+          0.09619293212890623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.0859375,
+        "bootstrap_standard_error": 0.04978198685803505,
+        "descriptive_percentile_95_interval": [
+          -0.01165771484375,
+          0.18335418701171868
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": -0.0257568359375,
+        "bootstrap_standard_error": 0.03633608219007771,
+        "descriptive_percentile_95_interval": [
+          -0.09686279296875,
+          0.04425048828125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.058441162109375,
+        "bootstrap_standard_error": 0.03311842687903884,
+        "descriptive_percentile_95_interval": [
+          0.005950927734375,
+          0.13565216064453123
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Qwen",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 10.0,
+    "records": 256,
+    "dependency_groups": 256,
+    "group_composition": {
+      "0:1": 128,
+      "1:0": 128
+    },
+    "bootstrap_seed": 3677075098,
+    "bootstrap_weight_sha256": "5322afc1a4c2fdd0a88fa2af758d6d1d5814788e29a340724d417b770bc6c6b6",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.54547119140625,
+        "bootstrap_standard_error": 0.03540672063558482,
+        "descriptive_percentile_95_interval": [
+          0.47680511474609377,
+          0.6155487060546874
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.65411376953125,
+        "bootstrap_standard_error": 0.033931724725356174,
+        "descriptive_percentile_95_interval": [
+          0.5872802734375,
+          0.7196670532226562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.66839599609375,
+        "bootstrap_standard_error": 0.03367519227455259,
+        "descriptive_percentile_95_interval": [
+          0.6022918701171875,
+          0.7327285766601562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.595794677734375,
+        "bootstrap_standard_error": 0.0352848188120244,
+        "descriptive_percentile_95_interval": [
+          0.5261810302734375,
+          0.6650749206542967
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.508544921875,
+        "bootstrap_standard_error": 0.03609809088636521,
+        "descriptive_percentile_95_interval": [
+          0.4373687744140625,
+          0.5796539306640625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.65203857421875,
+        "bootstrap_standard_error": 0.033901615906823696,
+        "descriptive_percentile_95_interval": [
+          0.5849594116210938,
+          0.7182052612304687
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.5479736328125,
+        "bootstrap_standard_error": 0.03563758796925734,
+        "descriptive_percentile_95_interval": [
+          0.47912445068359377,
+          0.6207321166992187
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.47332763671875,
+        "bootstrap_standard_error": 0.03628216950235695,
+        "descriptive_percentile_95_interval": [
+          0.40263214111328127,
+          0.5449234008789062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.56451416015625,
+        "bootstrap_standard_error": 0.036567942863762914,
+        "descriptive_percentile_95_interval": [
+          0.49249267578125,
+          0.63433837890625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.5948486328125,
+        "bootstrap_standard_error": 0.03485740076204865,
+        "descriptive_percentile_95_interval": [
+          0.5254501342773438,
+          0.66021728515625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.45050048828125,
+        "bootstrap_standard_error": 0.03657575801185048,
+        "descriptive_percentile_95_interval": [
+          0.37853851318359377,
+          0.5217300415039062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.615234375,
+        "bootstrap_standard_error": 0.03455661116010589,
+        "descriptive_percentile_95_interval": [
+          0.5497955322265625,
+          0.68365478515625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.45068359375,
+        "bootstrap_standard_error": 0.03603892572473265,
+        "descriptive_percentile_95_interval": [
+          0.37963714599609377,
+          0.5192886352539062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.58221435546875,
+        "bootstrap_standard_error": 0.035683460127616716,
+        "descriptive_percentile_95_interval": [
+          0.5098861694335938,
+          0.651611328125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.556243896484375,
+        "bootstrap_standard_error": 0.022654522905404748,
+        "descriptive_percentile_95_interval": [
+          0.5035682678222656,
+          0.5913101196289062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": -0.108642578125,
+        "bootstrap_standard_error": 0.03590235836599962,
+        "descriptive_percentile_95_interval": [
+          -0.1797515869140625,
+          -0.039120483398437544
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": -0.1229248046875,
+        "bootstrap_standard_error": 0.03598963755766697,
+        "descriptive_percentile_95_interval": [
+          -0.19323883056640626,
+          -0.05254974365234377
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": -0.050323486328125,
+        "bootstrap_standard_error": 0.05139533447682089,
+        "descriptive_percentile_95_interval": [
+          -0.15052490234375,
+          0.05197982788085925
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.03692626953125,
+        "bootstrap_standard_error": 0.04863239718281692,
+        "descriptive_percentile_95_interval": [
+          -0.0565826416015625,
+          0.13336639404296868
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": -0.1065673828125,
+        "bootstrap_standard_error": 0.03469705449790879,
+        "descriptive_percentile_95_interval": [
+          -0.17377471923828125,
+          -0.03899993896484377
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": -0.010772705078125,
+        "bootstrap_standard_error": 0.03509973172944267,
+        "descriptive_percentile_95_interval": [
+          -0.07004623413085938,
+          0.06799774169921868
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 1.0,
+    "records": 256,
+    "dependency_groups": 256,
+    "group_composition": {
+      "0:1": 128,
+      "1:0": 128
+    },
+    "bootstrap_seed": 3677075098,
+    "bootstrap_weight_sha256": "5322afc1a4c2fdd0a88fa2af758d6d1d5814788e29a340724d417b770bc6c6b6",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.5421142578125,
+        "bootstrap_standard_error": 0.035699247425805526,
+        "descriptive_percentile_95_interval": [
+          0.47137298583984377,
+          0.6127960205078125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.62774658203125,
+        "bootstrap_standard_error": 0.03450738838873347,
+        "descriptive_percentile_95_interval": [
+          0.5599960327148438,
+          0.6942169189453125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.626708984375,
+        "bootstrap_standard_error": 0.0343688533418374,
+        "descriptive_percentile_95_interval": [
+          0.55791015625,
+          0.6925674438476562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.606536865234375,
+        "bootstrap_standard_error": 0.035435212865832455,
+        "descriptive_percentile_95_interval": [
+          0.5371063232421875,
+          0.6760902404785156
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.52392578125,
+        "bootstrap_standard_error": 0.035738577218343386,
+        "descriptive_percentile_95_interval": [
+          0.45245361328125,
+          0.5938125610351562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.63580322265625,
+        "bootstrap_standard_error": 0.034296470868959775,
+        "descriptive_percentile_95_interval": [
+          0.5673171997070312,
+          0.70281982421875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.59124755859375,
+        "bootstrap_standard_error": 0.03568102770811102,
+        "descriptive_percentile_95_interval": [
+          0.5209335327148438,
+          0.6629638671875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.48590087890625,
+        "bootstrap_standard_error": 0.03596566037117172,
+        "descriptive_percentile_95_interval": [
+          0.41583251953125,
+          0.555419921875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.5028076171875,
+        "bootstrap_standard_error": 0.0363068427303035,
+        "descriptive_percentile_95_interval": [
+          0.43065948486328126,
+          0.5745269775390625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.53106689453125,
+        "bootstrap_standard_error": 0.03633611970938726,
+        "descriptive_percentile_95_interval": [
+          0.45898284912109377,
+          0.6003463745117187
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.5087890625,
+        "bootstrap_standard_error": 0.03606233344013941,
+        "descriptive_percentile_95_interval": [
+          0.4388397216796875,
+          0.5802124023437498
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.55950927734375,
+        "bootstrap_standard_error": 0.03608223891912289,
+        "descriptive_percentile_95_interval": [
+          0.48925323486328126,
+          0.6295181274414062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.49951171875,
+        "bootstrap_standard_error": 0.03646332555421505,
+        "descriptive_percentile_95_interval": [
+          0.42742767333984377,
+          0.5712295532226562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.61456298828125,
+        "bootstrap_standard_error": 0.03470886175476739,
+        "descriptive_percentile_95_interval": [
+          0.5458328247070312,
+          0.6823776245117187
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.519927978515625,
+        "bootstrap_standard_error": 0.020729055333320232,
+        "descriptive_percentile_95_interval": [
+          0.4894096374511719,
+          0.5708938598632812
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": -0.08563232421875,
+        "bootstrap_standard_error": 0.0376500586886522,
+        "descriptive_percentile_95_interval": [
+          -0.15893707275390626,
+          -0.014462280273437544
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": -0.0845947265625,
+        "bootstrap_standard_error": 0.03787478288583909,
+        "descriptive_percentile_95_interval": [
+          -0.158642578125,
+          -0.011044311523437544
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": -0.064422607421875,
+        "bootstrap_standard_error": 0.05511021037629315,
+        "descriptive_percentile_95_interval": [
+          -0.17120513916015626,
+          0.04352951049804671
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.0181884765625,
+        "bootstrap_standard_error": 0.049457943559500124,
+        "descriptive_percentile_95_interval": [
+          -0.07684783935546875,
+          0.11591033935546868
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": -0.09368896484375,
+        "bootstrap_standard_error": 0.04407695687405463,
+        "descriptive_percentile_95_interval": [
+          -0.17963714599609373,
+          -0.00579833984375
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.022186279296875,
+        "bootstrap_standard_error": 0.03440873764824329,
+        "descriptive_percentile_95_interval": [
+          -0.05502395629882813,
+          0.07943801879882811
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  },
+  {
+    "model": "Llama",
+    "experiment": "original_FalseQA_to_expanded_CREPE",
+    "C": 10.0,
+    "records": 256,
+    "dependency_groups": 256,
+    "group_composition": {
+      "0:1": 128,
+      "1:0": 128
+    },
+    "bootstrap_seed": 3677075098,
+    "bootstrap_weight_sha256": "5322afc1a4c2fdd0a88fa2af758d6d1d5814788e29a340724d417b770bc6c6b6",
+    "system_AUROC": {
+      "rhetorical": {
+        "estimate": 0.57025146484375,
+        "bootstrap_standard_error": 0.035451606772712134,
+        "descriptive_percentile_95_interval": [
+          0.4988983154296875,
+          0.6400787353515625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "generic": {
+        "estimate": 0.585205078125,
+        "bootstrap_standard_error": 0.034902064822973984,
+        "descriptive_percentile_95_interval": [
+          0.51776123046875,
+          0.6530181884765625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": 0.64202880859375,
+        "bootstrap_standard_error": 0.03390461381052101,
+        "descriptive_percentile_95_interval": [
+          0.574951171875,
+          0.7072219848632811
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": 0.595794677734375,
+        "bootstrap_standard_error": 0.0352848188120244,
+        "descriptive_percentile_95_interval": [
+          0.5261810302734375,
+          0.6650749206542967
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.508544921875,
+        "bootstrap_standard_error": 0.03609809088636521,
+        "descriptive_percentile_95_interval": [
+          0.4373687744140625,
+          0.5796539306640625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": 0.60198974609375,
+        "bootstrap_standard_error": 0.03454723362193837,
+        "descriptive_percentile_95_interval": [
+          0.536370849609375,
+          0.6710281372070311
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_00": {
+        "estimate": 0.5469970703125,
+        "bootstrap_standard_error": 0.03629572846292244,
+        "descriptive_percentile_95_interval": [
+          0.47613372802734377,
+          0.6206680297851562
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_01": {
+        "estimate": 0.56298828125,
+        "bootstrap_standard_error": 0.03580884992818581,
+        "descriptive_percentile_95_interval": [
+          0.4908447265625,
+          0.63140869140625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_02": {
+        "estimate": 0.5189208984375,
+        "bootstrap_standard_error": 0.036228345805872954,
+        "descriptive_percentile_95_interval": [
+          0.44750823974609377,
+          0.5899658203125
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_03": {
+        "estimate": 0.51666259765625,
+        "bootstrap_standard_error": 0.036058392851124964,
+        "descriptive_percentile_95_interval": [
+          0.444329833984375,
+          0.5839859008789062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_04": {
+        "estimate": 0.58740234375,
+        "bootstrap_standard_error": 0.03564351314603314,
+        "descriptive_percentile_95_interval": [
+          0.5179428100585938,
+          0.656494140625
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_05": {
+        "estimate": 0.58697509765625,
+        "bootstrap_standard_error": 0.035668458472740326,
+        "descriptive_percentile_95_interval": [
+          0.51708984375,
+          0.6552749633789062
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_06": {
+        "estimate": 0.4969482421875,
+        "bootstrap_standard_error": 0.036221578228235206,
+        "descriptive_percentile_95_interval": [
+          0.425347900390625,
+          0.5681823730468749
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_07": {
+        "estimate": 0.58050537109375,
+        "bootstrap_standard_error": 0.03518359210699148,
+        "descriptive_percentile_95_interval": [
+          0.5114120483398438,
+          0.65057373046875
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.55499267578125,
+        "bootstrap_standard_error": 0.01779249597153267,
+        "descriptive_percentile_95_interval": [
+          0.51678466796875,
+          0.5871330261230467
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    },
+    "rhetorical_minus_comparator": {
+      "generic": {
+        "estimate": -0.01495361328125,
+        "bootstrap_standard_error": 0.04186992553032501,
+        "descriptive_percentile_95_interval": [
+          -0.0975341796875,
+          0.06757202148437491
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "pca": {
+        "estimate": -0.07177734375,
+        "bootstrap_standard_error": 0.03880766313448112,
+        "descriptive_percentile_95_interval": [
+          -0.14715576171875,
+          0.004338073730468683
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "surface": {
+        "estimate": -0.025543212890625,
+        "bootstrap_standard_error": 0.04951466457641009,
+        "descriptive_percentile_95_interval": [
+          -0.12176742553710937,
+          0.07031555175781246
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "word_character_tfidf": {
+        "estimate": 0.06170654296875,
+        "bootstrap_standard_error": 0.04891702246052763,
+        "descriptive_percentile_95_interval": [
+          -0.035101318359374994,
+          0.15692291259765623
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "lexical_generic": {
+        "estimate": -0.03173828125,
+        "bootstrap_standard_error": 0.04146003879216376,
+        "descriptive_percentile_95_interval": [
+          -0.11291656494140626,
+          0.04901580810546868
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      },
+      "random_median": {
+        "estimate": 0.0152587890625,
+        "bootstrap_standard_error": 0.03495510276089212,
+        "descriptive_percentile_95_interval": [
+          -0.04882888793945313,
+          0.08655242919921868
+        ],
+        "bootstrap_repetitions": 5000,
+        "confirmatory_inference": false
+      }
+    }
+  }
+]

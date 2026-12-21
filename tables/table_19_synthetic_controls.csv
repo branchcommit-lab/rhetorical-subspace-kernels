@@ -1,0 +1,5 @@
+Evaluator,Condition,Rhetorical,Generic,Frozen direction,Random direction
+Qwen,Full constraints,1.5660,0.3210,2.9924,3.0025
+Qwen,Unrestricted,0.3787,0.2577,0.5683,0.7851
+Llama,Full constraints,0.3814,0.3804,0.9877,1.7290
+Llama,Unrestricted,0.2316,0.3191,0.5838,0.8235

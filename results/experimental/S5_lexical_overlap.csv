@@ -1,0 +1,31 @@
+model,lexical_overlap_bin,system,pairs,pair_concordance
+Qwen,Below 0.50,TFIDF,67,0.5671641791044776
+Qwen,Below 0.50,generic,67,0.6716417910447762
+Qwen,Below 0.50,rhetorical,67,0.7014925373134329
+Qwen,Below 0.50,PCA,67,0.7164179104477612
+Qwen,Below 0.50,generic_plus_rhetorical,67,0.7761194029850746
+Qwen,0.50 to below 0.80,TFIDF,440,0.4784090909090909
+Qwen,0.50 to below 0.80,generic,440,0.7545454545454545
+Qwen,0.50 to below 0.80,rhetorical,440,0.7477272727272727
+Qwen,0.50 to below 0.80,PCA,440,0.7181818181818181
+Qwen,0.50 to below 0.80,generic_plus_rhetorical,440,0.7659090909090909
+Qwen,0.80 to 1.00,TFIDF,176,0.4630681818181818
+Qwen,0.80 to 1.00,generic,176,0.6477272727272727
+Qwen,0.80 to 1.00,rhetorical,176,0.7613636363636364
+Qwen,0.80 to 1.00,PCA,176,0.6477272727272727
+Qwen,0.80 to 1.00,generic_plus_rhetorical,176,0.7272727272727273
+Llama,Below 0.50,TFIDF,67,0.5671641791044776
+Llama,Below 0.50,generic,67,0.7313432835820896
+Llama,Below 0.50,rhetorical,67,0.7164179104477612
+Llama,Below 0.50,PCA,67,0.6567164179104478
+Llama,Below 0.50,generic_plus_rhetorical,67,0.7313432835820896
+Llama,0.50 to below 0.80,TFIDF,440,0.4784090909090909
+Llama,0.50 to below 0.80,generic,440,0.7204545454545455
+Llama,0.50 to below 0.80,rhetorical,440,0.7386363636363636
+Llama,0.50 to below 0.80,PCA,440,0.725
+Llama,0.50 to below 0.80,generic_plus_rhetorical,440,0.7636363636363637
+Llama,0.80 to 1.00,TFIDF,176,0.4630681818181818
+Llama,0.80 to 1.00,generic,176,0.7215909090909091
+Llama,0.80 to 1.00,rhetorical,176,0.7443181818181818
+Llama,0.80 to 1.00,PCA,176,0.75
+Llama,0.80 to 1.00,generic_plus_rhetorical,176,0.7386363636363636

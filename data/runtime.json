@@ -1,0 +1,16 @@
+{
+  "python": "3.13.14 | packaged by conda-forge | (main, Jun 12 2026, 09:50:25) [GCC 14.3.0]",
+  "platform": "Linux-7.0.0-48-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "torch": "2.11.0+cu128",
+    "matplotlib": "3.11.1",
+    "pandas": "3.0.5",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0"
+  },
+  "torch_cuda": "12.8",
+  "torch_version": "2.11.0+cu128"
+}

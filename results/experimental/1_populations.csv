@@ -1,0 +1,7 @@
+Population,Negative,Positive,Total,Grouping
+CREPE training,128,128,256,Selected training groups
+FalseQA held out,683,683,1366,Candidate-pair groups
+AVeriTeC training,356,1243,1599,One per component
+AVeriTeC held out,65,238,303,One per component
+BuzzfeedUSE training,748,41,789,Domain-separated reserve
+BuzzfeedUSE held out,326,14,340,Publisher-domain proxies

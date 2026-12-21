@@ -1,0 +1,185 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/KaiDMML/FakeNewsNet/654361e1c8d5baa751baf1dac5032df621652280/dataset/gossipcop_real.csv",
+    "repository": "KaiDMML/FakeNewsNet",
+    "revision": "654361e1c8d5baa751baf1dac5032df621652280",
+    "source_path": "dataset/gossipcop_real.csv",
+    "sha256": "d721e9a8b7e660da05c089691743c33fecb25367074e936b5fab3d85cdcbe79f",
+    "bytes": 19978126
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KaiDMML/FakeNewsNet/654361e1c8d5baa751baf1dac5032df621652280/dataset/gossipcop_fake.csv",
+    "repository": "KaiDMML/FakeNewsNet",
+    "revision": "654361e1c8d5baa751baf1dac5032df621652280",
+    "source_path": "dataset/gossipcop_fake.csv",
+    "sha256": "c6932bffadb1230bc61c66bb2ca298f4ef28ce849d268313ad2eed41d18d4c99",
+    "bytes": 12538704
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KaiDMML/FakeNewsNet/654361e1c8d5baa751baf1dac5032df621652280/dataset/politifact_real.csv",
+    "repository": "KaiDMML/FakeNewsNet",
+    "revision": "654361e1c8d5baa751baf1dac5032df621652280",
+    "source_path": "dataset/politifact_real.csv",
+    "sha256": "2500f86a7addca0f59fe8cf089c0f802d3eca6980f53538992b3b0e9687dbae0",
+    "bytes": 8278658
+  },
+  {
+    "url": "https://raw.githubusercontent.com/KaiDMML/FakeNewsNet/654361e1c8d5baa751baf1dac5032df621652280/dataset/politifact_fake.csv",
+    "repository": "KaiDMML/FakeNewsNet",
+    "revision": "654361e1c8d5baa751baf1dac5032df621652280",
+    "source_path": "dataset/politifact_fake.csv",
+    "sha256": "abe7fe7aad801b1e2ab5fc963cbd0881d9670190262ae3df85e91c3380bd004c",
+    "bytes": 3286418
+  },
+  {
+    "url": "https://raw.githubusercontent.com/thunlp/FalseQA/9a9729974d8c5cfbfc6929e5b830111c0ed7c0c7/dataset/test.csv",
+    "repository": "thunlp/FalseQA",
+    "revision": "9a9729974d8c5cfbfc6929e5b830111c0ed7c0c7",
+    "source_path": "dataset/test.csv",
+    "sha256": "8983aa5054982b88be37cbc7ce3fd9c9faeb56fd1481da01f51a806dac110624",
+    "bytes": 219397
+  },
+  {
+    "url": "https://raw.githubusercontent.com/thunlp/FalseQA/9a9729974d8c5cfbfc6929e5b830111c0ed7c0c7/dataset/train.csv",
+    "repository": "thunlp/FalseQA",
+    "revision": "9a9729974d8c5cfbfc6929e5b830111c0ed7c0c7",
+    "source_path": "dataset/train.csv",
+    "sha256": "2aa13cf9dd1fb7751de17a59e83a225d3cc50eb263b32697d97f97968a9c160f",
+    "bytes": 248215
+  },
+  {
+    "url": "https://raw.githubusercontent.com/thunlp/FalseQA/9a9729974d8c5cfbfc6929e5b830111c0ed7c0c7/dataset/valid.csv",
+    "repository": "thunlp/FalseQA",
+    "revision": "9a9729974d8c5cfbfc6929e5b830111c0ed7c0c7",
+    "source_path": "dataset/valid.csv",
+    "sha256": "4546bd6b5bb3297c1eb1fbf0cab523ffb4d7a6a413ea4ab37bb33d014bec8a2c",
+    "bytes": 104696
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/data/train.json",
+    "repository": "MichSchli/AVeriTeC",
+    "revision": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+    "source_path": "data/train.json",
+    "sha256": "ae5eda7c42ddf1695ef185a7ba1bc716928f5adf57103e4f78aae5f9afe00f9c",
+    "bytes": 10184813,
+    "category": "AVeriTeC_train"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/data/dev.json",
+    "repository": "MichSchli/AVeriTeC",
+    "revision": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+    "source_path": "data/dev.json",
+    "sha256": "499793726b4a5406780928a3d9dedc48d6dd53de778f22437d129cacdb08e300",
+    "bytes": 1785475,
+    "category": "AVeriTeC_dev"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/MichSchli/AVeriTeC/7c62d1ec8df3fb560d6efe2b85fa191135636f81/README.md",
+    "repository": "MichSchli/AVeriTeC",
+    "revision": "7c62d1ec8df3fb560d6efe2b85fa191135636f81",
+    "source_path": "README.md",
+    "sha256": "8e1f5bff76c14672de04987fcaa6a0fcecfbb493f4c2b6c8f1c3443d91989fe5",
+    "bytes": 4771,
+    "category": "provenance_document"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/snopes_checked_v02.csv.zip",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "snopes_checked_v02.csv.zip",
+    "sha256": "a1c5e923f0bb8f799f1ab84d3e384935500751090e280e391f1e27807d8b6085",
+    "bytes": 515806,
+    "category": "Snopes312"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/buzzfeed-top.csv.zip",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "buzzfeed-top.csv.zip",
+    "sha256": "f3a265385c5039cf32afd9dcf6896802898d681512bca4d8a0ae44f332cde8a2",
+    "bytes": 35272,
+    "category": "BuzzfeedTop"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/buzzfeed-v02-originalLabels.txt.zip",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "buzzfeed-v02-originalLabels.txt.zip",
+    "sha256": "86b432f5d80ca67ed124263440cc74e811054f7534dbdd41b39ea8bd831ce13a",
+    "bytes": 1749521,
+    "category": "BuzzfeedUSE_original"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/buzzfeed-v02.txt.zip",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "buzzfeed-v02.txt.zip",
+    "sha256": "1db52b8179e3df1c8b47d5824853fe206625542ba4f7b2d2a1a48522f39b4e73",
+    "bytes": 1746730,
+    "category": "BuzzfeedUSE_binary_release"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/DataLoading_BigDataPaper.py",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "DataLoading_BigDataPaper.py",
+    "sha256": "89f1c20359c3ae79b9203641d5b263913b8abf2a2e03cbb942af891d3d908ac2",
+    "bytes": 7969,
+    "category": "provenance_document"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/README.md",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "README.md",
+    "sha256": "0230ab26eb06cd323551af887689139c6b273085cc21fc55933d5b23568fdca4",
+    "bytes": 813,
+    "category": "provenance_document"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/sfu-discourse-lab/Misinformation_detection/dbd11cc9cca13cae74fb30d87a735700d33d93de/scikitlearn_classification_FEVERPaper.py",
+    "repository": "sfu-discourse-lab/Misinformation_detection",
+    "revision": "dbd11cc9cca13cae74fb30d87a735700d33d93de",
+    "source_path": "scikitlearn_classification_FEVERPaper.py",
+    "sha256": "813a846dddd844f994c260087a3a9017bac033d41914744ec44b09130dc61a9c",
+    "bytes": 19187,
+    "category": "provenance_document"
+  },
+  {
+    "url": "https://huggingface.co/datasets/tasksource/CREPE/resolve/cd11ed2eb5b93c3cd9bd4f2a6255e4adee7c658f/train.jsonl",
+    "bytes": 48913867,
+    "sha256": "4fc58fd4512ea34f57d12c6763a62f819bb07d008d783047f8add060e3427002",
+    "repository": "tasksource/CREPE",
+    "revision": "cd11ed2eb5b93c3cd9bd4f2a6255e4adee7c658f",
+    "source_path": "train.jsonl"
+  },
+  {
+    "url": "https://huggingface.co/datasets/tasksource/CREPE/resolve/cd11ed2eb5b93c3cd9bd4f2a6255e4adee7c658f/dev.jsonl",
+    "bytes": 28303915,
+    "sha256": "33ac1ac43bd412be204ad87ffc152ea75da8cb6832dbb1832f53fad9ce9a7b64",
+    "repository": "tasksource/CREPE",
+    "revision": "cd11ed2eb5b93c3cd9bd4f2a6255e4adee7c658f",
+    "source_path": "dev.jsonl"
+  },
+  {
+    "url": "https://huggingface.co/datasets/tasksource/CREPE/resolve/cd11ed2eb5b93c3cd9bd4f2a6255e4adee7c658f/test.jsonl",
+    "bytes": 42311350,
+    "sha256": "2ac1a3a04b5124c701efb7e6842737ea2c8ee53915250b5f2ee877af284f5efe",
+    "repository": "tasksource/CREPE",
+    "revision": "cd11ed2eb5b93c3cd9bd4f2a6255e4adee7c658f",
+    "source_path": "test.jsonl"
+  },
+  {
+    "url": "https://zenodo.org/records/23955080/files/fgp-distortion.zip?download=1",
+    "repository": "https://github.com/branchcommit-lab/fgp-distortion",
+    "revision": "1.0.0",
+    "source_path": "fgp-distortion.zip",
+    "sha256": "bacf8d614096512afc20c5786bcf7b4bc233d6c6f2c8c0e212dde1c6daf14c2b",
+    "bytes": 9008435,
+    "md5": "825a97d49dec8d17fe167f05bb7aeeb7",
+    "doi": "https://doi.org/10.5281/zenodo.23955080",
+    "publication_doi": "https://doi.org/10.1038/s41598-026-80297-4",
+    "licence": "CC BY 4.0 for original synthetic corpora, subject to the terms of the source deposit",
+    "licence_url": "https://zenodo.org/records/23955080/files/LICENSES.md?download=1"
+  }
+]

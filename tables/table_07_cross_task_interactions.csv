@@ -1,0 +1,17 @@
+Model,V,Contrast,F adv.,V adv.,Effect (95% CI),Adj. p
+Qwen,AVeriTeC,G+R vs G,+1.70,-0.66,"+2.36 [1.20, 3.55]",0.00108
+Qwen,AVeriTeC,G+R vs G+P,+1.87,-0.70,"+2.57 [1.42, 3.76]",0.00070
+Qwen,AVeriTeC,R vs P,+2.92,+3.76,"-0.84 [-5.75, 4.06]",0.73465
+Qwen,AVeriTeC,R vs G,+1.69,-3.15,"+4.84 [-0.60, 10.37]",0.16724
+Qwen,BuzzfeedUSE,G+R vs G,+1.70,-1.14,"+2.84 [1.49, 4.66]",0.02240
+Qwen,BuzzfeedUSE,G+R vs G+P,+1.87,-0.94,"+2.81 [1.36, 4.86]",0.03108
+Qwen,BuzzfeedUSE,R vs P,+2.92,-13.76,"+16.68 [5.01, 28.58]",0.03108
+Qwen,BuzzfeedUSE,R vs G,+1.69,-16.98,"+18.67 [8.57, 29.76]",0.00495
+Llama,AVeriTeC,G+R vs G,+2.42,-0.16,"+2.58 [1.40, 3.76]",0.00060
+Llama,AVeriTeC,G+R vs G+P,+2.94,-0.03,"+2.97 [1.74, 4.20]",0.00032
+Llama,AVeriTeC,R vs P,+3.86,-3.76,"+7.62 [2.15, 13.15]",0.03108
+Llama,AVeriTeC,R vs G,+2.34,-11.01,"+13.35 [7.33, 19.58]",0.00070
+Llama,BuzzfeedUSE,G+R vs G,+2.42,-1.05,"+3.47 [2.15, 5.07]",0.00154
+Llama,BuzzfeedUSE,G+R vs G+P,+2.94,+0.46,"+2.48 [0.70, 4.11]",0.03108
+Llama,BuzzfeedUSE,R vs P,+3.86,-13.85,"+17.71 [7.80, 28.14]",0.00640
+Llama,BuzzfeedUSE,R vs G,+2.34,-16.32,"+18.66 [9.84, 28.49]",0.00240

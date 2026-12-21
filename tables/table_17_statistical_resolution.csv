@@ -1,0 +1,8 @@
+Family,Total,Supported,Unresolved,Non-estimable
+metric contrasts,128,17,109,2
+cross task interactions,16,14,2,0
+directional interactions,4,4,0,0
+pair complementarity,8,4,4,0
+domain contrasts,64,0,32,32
+individual domains,168,0,53,115
+Total,388,39,200,149

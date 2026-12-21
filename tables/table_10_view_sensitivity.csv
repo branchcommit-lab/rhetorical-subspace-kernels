@@ -1,0 +1,5 @@
+Model,Transfer,R vs G,R vs P,R vs random median
+Qwen,CREPE → FalseQA,10/12; -1.07 to +6.76,12/12; +1.23 to +10.89,10/12; -0.57 to +11.31
+Qwen,FalseQA → CREPE,3/12; -9.48 to +5.46,7/12; -9.94 to +2.18,8/12; -6.17 to +11.84
+Llama,CREPE → FalseQA,7/12; -4.06 to +6.29,10/12; -3.74 to +5.66,11/12; -0.96 to +11.48
+Llama,FalseQA → CREPE,4/12; -13.93 to +5.75,5/12; -5.93 to +13.34,9/12; -12.72 to +17.16

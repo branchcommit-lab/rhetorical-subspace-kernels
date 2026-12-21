@@ -1,0 +1,1757 @@
+[
+  {
+    "generator": "DeepSeek",
+    "condition": "full",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.14156476048617592,
+        "minimum": 0.11428513720530795,
+        "maximum": 0.17886246461528432
+      },
+      "ensemble_mean_difference": {
+        "median": -0.13114786001605533,
+        "minimum": -0.17744678439995187,
+        "maximum": 0.002473838217204316
+      },
+      "generic_centroid_distance": {
+        "median": 0.42523923528728735,
+        "minimum": 0.4104664964994391,
+        "maximum": 0.4597938660035002
+      },
+      "median_frozen_direction_Wasserstein": 0.5077327181554739,
+      "median_random_direction_Wasserstein": 0.8798362284163757
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.17092799844218554,
+        "minimum": 0.10663351124025337,
+        "maximum": 0.20990515235193236
+      },
+      "ensemble_mean_difference": {
+        "median": -0.16466410688180055,
+        "minimum": -0.20924420810541267,
+        "maximum": -0.03104240864854091
+      },
+      "generic_centroid_distance": {
+        "median": 0.44116744706837235,
+        "minimum": 0.42871128765277344,
+        "maximum": 0.47576217306324436
+      },
+      "median_frozen_direction_Wasserstein": 0.5011533232199312,
+      "median_random_direction_Wasserstein": 0.8726135585337413
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "full",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.1927675930098154,
+        "minimum": 0.14787441925095746,
+        "maximum": 0.2193266205637416
+      },
+      "ensemble_mean_difference": {
+        "median": -0.12340651006400993,
+        "minimum": -0.21715444966722974,
+        "maximum": 0.02166377301749467
+      },
+      "generic_centroid_distance": {
+        "median": 0.4490995532854582,
+        "minimum": 0.43764863294680967,
+        "maximum": 0.4550368160891772
+      },
+      "median_frozen_direction_Wasserstein": 0.5700026588508413,
+      "median_random_direction_Wasserstein": 0.9545205437397697
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.2002206929620038,
+        "minimum": 0.16327603608945718,
+        "maximum": 0.24551422705212156
+      },
+      "ensemble_mean_difference": {
+        "median": -0.1517662874489018,
+        "minimum": -0.24551422705212161,
+        "maximum": -0.006696004367397201
+      },
+      "generic_centroid_distance": {
+        "median": 0.46400639736142174,
+        "minimum": 0.45412335112112995,
+        "maximum": 0.46787835617626033
+      },
+      "median_frozen_direction_Wasserstein": 0.5460835273908263,
+      "median_random_direction_Wasserstein": 0.9564137521601963
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "full",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.3194980977301209,
+        "minimum": 0.306582697832596,
+        "maximum": 0.3345482752418159
+      },
+      "ensemble_mean_difference": {
+        "median": 0.28937466440020515,
+        "minimum": 0.2713741447857594,
+        "maximum": 0.29163909636798363
+      },
+      "generic_centroid_distance": {
+        "median": 0.34239683138155863,
+        "minimum": 0.3394517210164126,
+        "maximum": 0.3493667319295212
+      },
+      "median_frozen_direction_Wasserstein": 0.6597047264521063,
+      "median_random_direction_Wasserstein": 0.46558068987822443
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.2230410380268659,
+        "minimum": 0.20645574008695614,
+        "maximum": 0.23077233059577149
+      },
+      "ensemble_mean_difference": {
+        "median": 0.20601254588621076,
+        "minimum": 0.188012026271765,
+        "maximum": 0.20827697785398924
+      },
+      "generic_centroid_distance": {
+        "median": 0.3805041350827529,
+        "minimum": 0.3764218584924208,
+        "maximum": 0.39053794453303287
+      },
+      "median_frozen_direction_Wasserstein": 0.5627713152200985,
+      "median_random_direction_Wasserstein": 0.5010505877327259
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "full",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.09311366882519109,
+        "minimum": 0.0831524509456833,
+        "maximum": 0.17577256881865633
+      },
+      "ensemble_mean_difference": {
+        "median": -0.023078188951210832,
+        "minimum": -0.07682950000152122,
+        "maximum": 0.046444671754352296
+      },
+      "generic_centroid_distance": {
+        "median": 0.37717558005080454,
+        "minimum": 0.37243800806191785,
+        "maximum": 0.3990261497494943
+      },
+      "median_frozen_direction_Wasserstein": 0.5648838589873757,
+      "median_random_direction_Wasserstein": 0.8914627877710306
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.10869265891577147,
+        "minimum": 0.09286343523563284,
+        "maximum": 0.18987157181858788
+      },
+      "ensemble_mean_difference": {
+        "median": -0.06003208213752498,
+        "minimum": -0.11206457002755088,
+        "maximum": 0.006053132247469339
+      },
+      "generic_centroid_distance": {
+        "median": 0.39774420671369165,
+        "minimum": 0.3914407470632975,
+        "maximum": 0.4176944898583162
+      },
+      "median_frozen_direction_Wasserstein": 0.6104995199186616,
+      "median_random_direction_Wasserstein": 0.9156534925455786
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "naive",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.14715023779700281,
+        "minimum": 0.12680701830359936,
+        "maximum": 0.15655440941456214
+      },
+      "ensemble_mean_difference": {
+        "median": -0.00549311670011432,
+        "minimum": -0.1167478006374928,
+        "maximum": 0.03479871482258118
+      },
+      "generic_centroid_distance": {
+        "median": 0.38127909368373364,
+        "minimum": 0.3576955855826303,
+        "maximum": 0.4265363146088615
+      },
+      "median_frozen_direction_Wasserstein": 0.628985841788904,
+      "median_random_direction_Wasserstein": 0.7592916782817375
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.1577898252022719,
+        "minimum": 0.15579392018015253,
+        "maximum": 0.1588126397485059
+      },
+      "ensemble_mean_difference": {
+        "median": -0.03385289408500619,
+        "minimum": -0.14510757802238466,
+        "maximum": 0.006438937437689307
+      },
+      "generic_centroid_distance": {
+        "median": 0.3984173124707615,
+        "minimum": 0.3747312854676969,
+        "maximum": 0.44118911225251534
+      },
+      "median_frozen_direction_Wasserstein": 0.6831573172577934,
+      "median_random_direction_Wasserstein": 0.7575574242506308
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "naive",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.15729942679561523,
+        "minimum": 0.1332318794487364,
+        "maximum": 0.286435476630101
+      },
+      "ensemble_mean_difference": {
+        "median": 0.02877821543333331,
+        "minimum": -0.09607349770914947,
+        "maximum": 0.1269850675978545
+      },
+      "generic_centroid_distance": {
+        "median": 0.40741221271822936,
+        "minimum": 0.38237635114563484,
+        "maximum": 0.42150020897270685
+      },
+      "median_frozen_direction_Wasserstein": 0.6210990863933722,
+      "median_random_direction_Wasserstein": 0.7486757906853396
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.16065538211115343,
+        "minimum": 0.13782012247382602,
+        "maximum": 0.2830775044879295
+      },
+      "ensemble_mean_difference": {
+        "median": 0.0004184380484414385,
+        "minimum": -0.12443327509404134,
+        "maximum": 0.09862529021296262
+      },
+      "generic_centroid_distance": {
+        "median": 0.42227009373675434,
+        "minimum": 0.39773570065047603,
+        "maximum": 0.434171174756704
+      },
+      "median_frozen_direction_Wasserstein": 0.5498104205020309,
+      "median_random_direction_Wasserstein": 0.6679495480332232
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "naive",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.4671772963687077,
+        "minimum": 0.41950825306909184,
+        "maximum": 0.6840757375527521
+      },
+      "ensemble_mean_difference": {
+        "median": 0.4631070082204078,
+        "minimum": 0.41598475546548835,
+        "maximum": 0.6840757375527518
+      },
+      "generic_centroid_distance": {
+        "median": 0.543040446291064,
+        "minimum": 0.4729434323387252,
+        "maximum": 0.5471740242452271
+      },
+      "median_frozen_direction_Wasserstein": 0.767863220951494,
+      "median_random_direction_Wasserstein": 0.716438333408216
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.37974488970641346,
+        "minimum": 0.33262263695149397,
+        "maximum": 0.6007136190387575
+      },
+      "ensemble_mean_difference": {
+        "median": 0.3797448897064134,
+        "minimum": 0.33262263695149397,
+        "maximum": 0.6007136190387574
+      },
+      "generic_centroid_distance": {
+        "median": 0.5853137183000146,
+        "minimum": 0.5198963006540206,
+        "maximum": 0.5900244963235264
+      },
+      "median_frozen_direction_Wasserstein": 0.6147937395562152,
+      "median_random_direction_Wasserstein": 0.793922942797879
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "naive",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.09608497358228395,
+        "minimum": 0.06984434725671498,
+        "maximum": 0.1741700423423262
+      },
+      "ensemble_mean_difference": {
+        "median": -0.04021252603245956,
+        "minimum": -0.04111020667442522,
+        "maximum": 0.024395049427950177
+      },
+      "generic_centroid_distance": {
+        "median": 0.3859184626395695,
+        "minimum": 0.3564218074538288,
+        "maximum": 0.3889130082360868
+      },
+      "median_frozen_direction_Wasserstein": 0.5719148070953737,
+      "median_random_direction_Wasserstein": 0.706423052936825
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.11701023115273487,
+        "minimum": 0.05793327192608802,
+        "maximum": 0.18373241653126693
+      },
+      "ensemble_mean_difference": {
+        "median": -0.06857230341735143,
+        "minimum": -0.07462645354017045,
+        "maximum": -0.007402374277510615
+      },
+      "generic_centroid_distance": {
+        "median": 0.4013817691180215,
+        "minimum": 0.3771523536929587,
+        "maximum": 0.4069425444921673
+      },
+      "median_frozen_direction_Wasserstein": 0.5102169286068796,
+      "median_random_direction_Wasserstein": 0.6431646874356718
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "only_F5",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.10211634847845533,
+        "minimum": 0.0743123212862759,
+        "maximum": 0.14898738966199881
+      },
+      "ensemble_mean_difference": {
+        "median": -0.04880412798366568,
+        "minimum": -0.07734549396957047,
+        "maximum": -0.029298271035839818
+      },
+      "generic_centroid_distance": {
+        "median": 0.34331007306415834,
+        "minimum": 0.3431172081264022,
+        "maximum": 0.35787017391229003
+      },
+      "median_frozen_direction_Wasserstein": 0.550101686330326,
+      "median_random_direction_Wasserstein": 0.6333929843130466
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.13347652228946,
+        "minimum": 0.10125752832517088,
+        "maximum": 0.16760687495000806
+      },
+      "ensemble_mean_difference": {
+        "median": -0.07716390536855755,
+        "minimum": -0.10914291767503126,
+        "maximum": -0.05765804842073169
+      },
+      "generic_centroid_distance": {
+        "median": 0.3610656107721466,
+        "minimum": 0.35690103994647493,
+        "maximum": 0.37360558886346307
+      },
+      "median_frozen_direction_Wasserstein": 0.531470946113366,
+      "median_random_direction_Wasserstein": 0.6935814286510609
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "only_F5",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.17914567089922567,
+        "minimum": 0.1457314960860705,
+        "maximum": 0.23645241588921673
+      },
+      "ensemble_mean_difference": {
+        "median": -0.07712999942333115,
+        "minimum": -0.23135731165891804,
+        "maximum": -0.03665331570861968
+      },
+      "generic_centroid_distance": {
+        "median": 0.3730584768759537,
+        "minimum": 0.36642177509256885,
+        "maximum": 0.38654692116208705
+      },
+      "median_frozen_direction_Wasserstein": 0.7491583342273103,
+      "median_random_direction_Wasserstein": 1.4254101522475375
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.21642804945620925,
+        "minimum": 0.17245968672324385,
+        "maximum": 0.26051360326954986
+      },
+      "ensemble_mean_difference": {
+        "median": -0.10548977680822302,
+        "minimum": -0.2597170890438099,
+        "maximum": -0.06501309309351155
+      },
+      "generic_centroid_distance": {
+        "median": 0.3902566896667383,
+        "minimum": 0.3833728085605739,
+        "maximum": 0.4007135937633721
+      },
+      "median_frozen_direction_Wasserstein": 0.8609964298624017,
+      "median_random_direction_Wasserstein": 1.5473446734857468
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "only_F5",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.20026592606973867,
+        "minimum": 0.15262026990782931,
+        "maximum": 0.2131830807735365
+      },
+      "ensemble_mean_difference": {
+        "median": 0.18361936279169727,
+        "minimum": 0.12390320005262506,
+        "maximum": 0.20047617957608282
+      },
+      "generic_centroid_distance": {
+        "median": 0.37846807037339875,
+        "minimum": 0.3735897229411446,
+        "maximum": 0.3992588749213321
+      },
+      "median_frozen_direction_Wasserstein": 0.4800151339480437,
+      "median_random_direction_Wasserstein": 0.6458736003259856
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.11874950066759692,
+        "minimum": 0.0700764998694152,
+        "maximum": 0.13598100788322565
+      },
+      "ensemble_mean_difference": {
+        "median": 0.10025724427770288,
+        "minimum": 0.040541081538630674,
+        "maximum": 0.11711406106208844
+      },
+      "generic_centroid_distance": {
+        "median": 0.42475558959425874,
+        "minimum": 0.4151792545069736,
+        "maximum": 0.44373097690542423
+      },
+      "median_frozen_direction_Wasserstein": 0.3695499154104079,
+      "median_random_direction_Wasserstein": 0.6669977999220431
+    }
+  },
+  {
+    "generator": "DeepSeek",
+    "condition": "only_F5",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.12070076081203615,
+        "minimum": 0.10362623800319129,
+        "maximum": 0.15924776644483407
+      },
+      "ensemble_mean_difference": {
+        "median": -0.052304966460420044,
+        "minimum": -0.09084919735748404,
+        "maximum": 0.08369251300156472
+      },
+      "generic_centroid_distance": {
+        "median": 0.3542877858115237,
+        "minimum": 0.3126170307893971,
+        "maximum": 0.3560234220049618
+      },
+      "median_frozen_direction_Wasserstein": 0.5930746173706948,
+      "median_random_direction_Wasserstein": 0.6667336313676215
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.12635565845152347,
+        "minimum": 0.12293813358102818,
+        "maximum": 0.16056851456929924
+      },
+      "ensemble_mean_difference": {
+        "median": -0.08066474384531191,
+        "minimum": -0.1192089747423759,
+        "maximum": 0.055332735616672846
+      },
+      "generic_centroid_distance": {
+        "median": 0.3645266894218165,
+        "minimum": 0.3213279257161839,
+        "maximum": 0.36710801698319506
+      },
+      "median_frozen_direction_Wasserstein": 0.5535953861014749,
+      "median_random_direction_Wasserstein": 0.614821253955014
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "full",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.17638315552840492,
+        "minimum": 0.16499265232982985,
+        "maximum": 0.19080342362763186
+      },
+      "ensemble_mean_difference": {
+        "median": 0.05247683276833126,
+        "minimum": 0.02546480164222259,
+        "maximum": 0.05586033666513318
+      },
+      "generic_centroid_distance": {
+        "median": 0.416078438729878,
+        "minimum": 0.4099975666335993,
+        "maximum": 0.4187573412183338
+      },
+      "median_frozen_direction_Wasserstein": 0.819281251761131,
+      "median_random_direction_Wasserstein": 0.5743108982342763
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.11226009281222513,
+        "minimum": 0.10440666799523114,
+        "maximum": 0.12195049042579036
+      },
+      "ensemble_mean_difference": {
+        "median": -0.010259407822249655,
+        "minimum": -0.03555261578807384,
+        "maximum": -0.001719434444594381
+      },
+      "generic_centroid_distance": {
+        "median": 0.43251172843082236,
+        "minimum": 0.4289918566863549,
+        "maximum": 0.4368061536484278
+      },
+      "median_frozen_direction_Wasserstein": 0.7267625909691346,
+      "median_random_direction_Wasserstein": 0.5576187052358877
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "full",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.12348672320996867,
+        "minimum": 0.10143818937162194,
+        "maximum": 0.15685032417602401
+      },
+      "ensemble_mean_difference": {
+        "median": 0.016331389772185678,
+        "minimum": -0.07183616968299217,
+        "maximum": 0.016782144011228795
+      },
+      "generic_centroid_distance": {
+        "median": 0.4586173714162282,
+        "minimum": 0.45446068048579197,
+        "maximum": 0.4608727824227677
+      },
+      "median_frozen_direction_Wasserstein": 0.8578350482824817,
+      "median_random_direction_Wasserstein": 0.7670795102079975
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.13802343968083386,
+        "minimum": 0.07879104116486901,
+        "maximum": 0.1394807483365746
+      },
+      "ensemble_mean_difference": {
+        "median": -0.012028387612706193,
+        "minimum": -0.10019594706788404,
+        "maximum": -0.011577633373663077
+      },
+      "generic_centroid_distance": {
+        "median": 0.46498459872315984,
+        "minimum": 0.4600611432049751,
+        "maximum": 0.4655598228574173
+      },
+      "median_frozen_direction_Wasserstein": 0.8362934219287305,
+      "median_random_direction_Wasserstein": 0.6906337095995319
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "full",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.1792822685491565,
+        "minimum": 0.17123477044392213,
+        "maximum": 0.24958082068174223
+      },
+      "ensemble_mean_difference": {
+        "median": 0.057799406745827564,
+        "minimum": -0.017475863091434785,
+        "maximum": 0.059334506193486125
+      },
+      "generic_centroid_distance": {
+        "median": 0.4166907402413908,
+        "minimum": 0.40354023247056486,
+        "maximum": 0.4278505942037611
+      },
+      "median_frozen_direction_Wasserstein": 0.721115011269335,
+      "median_random_direction_Wasserstein": 0.531138259156795
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.1392150119173538,
+        "minimum": 0.09587041933357772,
+        "maximum": 0.1459722377807057
+      },
+      "ensemble_mean_difference": {
+        "median": -0.025562711768166824,
+        "minimum": -0.10083798160542917,
+        "maximum": -0.024027612320508263
+      },
+      "generic_centroid_distance": {
+        "median": 0.4443617177721056,
+        "minimum": 0.4357379322064323,
+        "maximum": 0.4530805505276125
+      },
+      "median_frozen_direction_Wasserstein": 0.6580965583518659,
+      "median_random_direction_Wasserstein": 0.5763650107606029
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "full",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.17928326030587474,
+        "minimum": 0.1554224348506446,
+        "maximum": 0.1862470990800782
+      },
+      "ensemble_mean_difference": {
+        "median": 0.09959215984053604,
+        "minimum": 0.00018229827677157528,
+        "maximum": 0.14620518140555172
+      },
+      "generic_centroid_distance": {
+        "median": 0.4147000246394265,
+        "minimum": 0.39760540854079734,
+        "maximum": 0.41606940619471516
+      },
+      "median_frozen_direction_Wasserstein": 0.7613843042004675,
+      "median_random_direction_Wasserstein": 0.5275758666070163
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.10583430368988155,
+        "minimum": 0.09913750692499877,
+        "maximum": 0.11815940866850183
+      },
+      "ensemble_mean_difference": {
+        "median": 0.03169944976910177,
+        "minimum": -0.059116295993240475,
+        "maximum": 0.09034423345610859
+      },
+      "generic_centroid_distance": {
+        "median": 0.43208847178780313,
+        "minimum": 0.42243346174408214,
+        "maximum": 0.4325938170733594
+      },
+      "median_frozen_direction_Wasserstein": 0.6938280284050078,
+      "median_random_direction_Wasserstein": 0.5615788566847262
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "naive",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.09419562941446313,
+        "minimum": 0.04952721679423329,
+        "maximum": 0.11762969105634472
+      },
+      "ensemble_mean_difference": {
+        "median": -0.029609459495295365,
+        "minimum": -0.030492954453822718,
+        "maximum": 0.0036563591515557103
+      },
+      "generic_centroid_distance": {
+        "median": 0.3805369674799186,
+        "minimum": 0.371688529384919,
+        "maximum": 0.3824404014145837
+      },
+      "median_frozen_direction_Wasserstein": 0.6556341845369086,
+      "median_random_direction_Wasserstein": 0.7211038460512129
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.11272925195667527,
+        "minimum": 0.05302525161406162,
+        "maximum": 0.14022579019879589
+      },
+      "ensemble_mean_difference": {
+        "median": -0.057969236880187236,
+        "minimum": -0.05885273183871459,
+        "maximum": -0.02470341823333616
+      },
+      "generic_centroid_distance": {
+        "median": 0.39892663879094376,
+        "minimum": 0.39000988457851776,
+        "maximum": 0.40074287955814986
+      },
+      "median_frozen_direction_Wasserstein": 0.7076866172527997,
+      "median_random_direction_Wasserstein": 0.8052291636957389
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "naive",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.09039045026780723,
+        "minimum": 0.08941388987414634,
+        "maximum": 0.09821648292449284
+      },
+      "ensemble_mean_difference": {
+        "median": 0.00432093680718898,
+        "minimum": -0.04469878028809238,
+        "maximum": 0.047154237595833204
+      },
+      "generic_centroid_distance": {
+        "median": 0.4159584165995212,
+        "minimum": 0.37641536139338,
+        "maximum": 0.4199498349314963
+      },
+      "median_frozen_direction_Wasserstein": 0.811494464040331,
+      "median_random_direction_Wasserstein": 0.7957729196134297
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.07421673317456728,
+        "minimum": 0.07256567412347328,
+        "maximum": 0.11407748195322465
+      },
+      "ensemble_mean_difference": {
+        "median": -0.02403884057770289,
+        "minimum": -0.07305855767298425,
+        "maximum": 0.018794460210941333
+      },
+      "generic_centroid_distance": {
+        "median": 0.4319007232139192,
+        "minimum": 0.3896129275642,
+        "maximum": 0.4353123575441414
+      },
+      "median_frozen_direction_Wasserstein": 0.7270673278200706,
+      "median_random_direction_Wasserstein": 0.7082302067444466
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "naive",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.297517879827556,
+        "minimum": 0.28373498243000245,
+        "maximum": 0.299099661290219
+      },
+      "ensemble_mean_difference": {
+        "median": -0.12354785983133745,
+        "minimum": -0.14533632379758088,
+        "maximum": -0.10905794326876248
+      },
+      "generic_centroid_distance": {
+        "median": 0.47904478436342574,
+        "minimum": 0.46497325407532486,
+        "maximum": 0.48682133338653316
+      },
+      "median_frozen_direction_Wasserstein": 0.6522072969442034,
+      "median_random_direction_Wasserstein": 0.7537671240889801
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.2622147871419904,
+        "minimum": 0.24458959991681237,
+        "maximum": 0.27635614466802044
+      },
+      "ensemble_mean_difference": {
+        "median": -0.20690997834533184,
+        "minimum": -0.22869844231157527,
+        "maximum": -0.19242006178275686
+      },
+      "generic_centroid_distance": {
+        "median": 0.5005438794978082,
+        "minimum": 0.4814123448086847,
+        "maximum": 0.5032135291998923
+      },
+      "median_frozen_direction_Wasserstein": 0.6450998727409397,
+      "median_random_direction_Wasserstein": 0.7062450455518334
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "naive",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.135795419235533,
+        "minimum": 0.09218616386375693,
+        "maximum": 0.19122342536411424
+      },
+      "ensemble_mean_difference": {
+        "median": -0.0895975892397487,
+        "minimum": -0.15888643366015254,
+        "maximum": -0.05631344646990588
+      },
+      "generic_centroid_distance": {
+        "median": 0.38919205961512726,
+        "minimum": 0.3891408971217867,
+        "maximum": 0.4063775345397718
+      },
+      "median_frozen_direction_Wasserstein": 0.7337579845826228,
+      "median_random_direction_Wasserstein": 0.673649075608529
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.14060709937410867,
+        "minimum": 0.10992255675809848,
+        "maximum": 0.2069338148497224
+      },
+      "ensemble_mean_difference": {
+        "median": -0.11967618978492495,
+        "minimum": -0.1872462110450444,
+        "maximum": -0.08639204701508213
+      },
+      "generic_centroid_distance": {
+        "median": 0.4075213812039782,
+        "minimum": 0.4049764197720029,
+        "maximum": 0.42289061380917997
+      },
+      "median_frozen_direction_Wasserstein": 0.6807025423879869,
+      "median_random_direction_Wasserstein": 0.612442127491125
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "only_F5",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.1805466476006484,
+        "minimum": 0.15595434841811404,
+        "maximum": 0.2052917529332103
+      },
+      "ensemble_mean_difference": {
+        "median": 0.14154561757201045,
+        "minimum": 0.10202070534239094,
+        "maximum": 0.1974206075767212
+      },
+      "generic_centroid_distance": {
+        "median": 0.3990949223196878,
+        "minimum": 0.39207321933764167,
+        "maximum": 0.4027725047814661
+      },
+      "median_frozen_direction_Wasserstein": 0.8064670975592914,
+      "median_random_direction_Wasserstein": 0.7216789920314708
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.13666566833631769,
+        "minimum": 0.11311658647821059,
+        "maximum": 0.1715346448186159
+      },
+      "ensemble_mean_difference": {
+        "median": 0.10974819386654966,
+        "minimum": 0.07194210479721469,
+        "maximum": 0.1656231838712604
+      },
+      "generic_centroid_distance": {
+        "median": 0.41050900948968577,
+        "minimum": 0.40340269129514333,
+        "maximum": 0.41755301245064685
+      },
+      "median_frozen_direction_Wasserstein": 0.7229748260320541,
+      "median_random_direction_Wasserstein": 0.6392354773013051
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "only_F5",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.1764762029465145,
+        "minimum": 0.10380089596169109,
+        "maximum": 0.20442493264644385
+      },
+      "ensemble_mean_difference": {
+        "median": 0.10553366023747363,
+        "minimum": 0.07467044426881647,
+        "maximum": 0.167543164350287
+      },
+      "generic_centroid_distance": {
+        "median": 0.40742222877362044,
+        "minimum": 0.39567990971700784,
+        "maximum": 0.4392601952228301
+      },
+      "median_frozen_direction_Wasserstein": 0.8020050484305628,
+      "median_random_direction_Wasserstein": 0.7471688689574776
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.13810193797844772,
+        "minimum": 0.08937536242321228,
+        "maximum": 0.16801657650244511
+      },
+      "ensemble_mean_difference": {
+        "median": 0.07717388285258175,
+        "minimum": 0.0463106668839246,
+        "maximum": 0.13918338696539512
+      },
+      "generic_centroid_distance": {
+        "median": 0.4181465472051545,
+        "minimum": 0.40592754728581987,
+        "maximum": 0.44977405072112325
+      },
+      "median_frozen_direction_Wasserstein": 0.7463640833314809,
+      "median_random_direction_Wasserstein": 0.6477420699941182
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "only_F5",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.19925690840063334,
+        "minimum": 0.16895517765341808,
+        "maximum": 0.28268901401369906
+      },
+      "ensemble_mean_difference": {
+        "median": 0.17099112264466704,
+        "minimum": 0.15276754016445332,
+        "maximum": 0.22759818360073236
+      },
+      "generic_centroid_distance": {
+        "median": 0.38693558875150963,
+        "minimum": 0.38512582188513056,
+        "maximum": 0.39884888957040615
+      },
+      "median_frozen_direction_Wasserstein": 0.6120086910189402,
+      "median_random_direction_Wasserstein": 0.4795921742205301
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.11369066266898284,
+        "minimum": 0.1030466376816178,
+        "maximum": 0.17432952898188267
+      },
+      "ensemble_mean_difference": {
+        "median": 0.08762900413067265,
+        "minimum": 0.06940542165045893,
+        "maximum": 0.14423606508673797
+      },
+      "generic_centroid_distance": {
+        "median": 0.40355169138606756,
+        "minimum": 0.40208027377825317,
+        "maximum": 0.421294702355655
+      },
+      "median_frozen_direction_Wasserstein": 0.5942065786658326,
+      "median_random_direction_Wasserstein": 0.5423353630533387
+    }
+  },
+  {
+    "generator": "Phi",
+    "condition": "only_F5",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.19318057012398868,
+        "minimum": 0.16746869793076316,
+        "maximum": 0.2591308079086148
+      },
+      "ensemble_mean_difference": {
+        "median": 0.17734280104998185,
+        "minimum": 0.15571695158489662,
+        "maximum": 0.24984713251939988
+      },
+      "generic_centroid_distance": {
+        "median": 0.39257243191013963,
+        "minimum": 0.39204262483140545,
+        "maximum": 0.399299834593357
+      },
+      "median_frozen_direction_Wasserstein": 0.8079972710323604,
+      "median_random_direction_Wasserstein": 0.7009958636752021
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.15868609009022178,
+        "minimum": 0.13075996850643506,
+        "maximum": 0.22878016724517397
+      },
+      "ensemble_mean_difference": {
+        "median": 0.14898302366508998,
+        "minimum": 0.12391952787943583,
+        "maximum": 0.221487355134508
+      },
+      "generic_centroid_distance": {
+        "median": 0.40546456037761525,
+        "minimum": 0.4044908716234712,
+        "maximum": 0.40908624091761264
+      },
+      "median_frozen_direction_Wasserstein": 0.7166559720610732,
+      "median_random_direction_Wasserstein": 0.6053958752555152
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "ablate_F15",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.29797887886904995,
+        "minimum": 0.24204229502660116,
+        "maximum": 0.37269124370671963
+      },
+      "ensemble_mean_difference": {
+        "median": -0.0622070390521402,
+        "minimum": -0.17901020653843303,
+        "maximum": -0.04594505393377829
+      },
+      "generic_centroid_distance": {
+        "median": 0.3127250928183959,
+        "minimum": 0.3089878913376365,
+        "maximum": 0.32541506521124036
+      },
+      "median_frozen_direction_Wasserstein": 0.8068240141380464,
+      "median_random_direction_Wasserstein": 1.3933003963863582
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.34823915000620864,
+        "minimum": 0.26631147794582183,
+        "maximum": 0.40545343504860415
+      },
+      "ensemble_mean_difference": {
+        "median": -0.10775504803987651,
+        "minimum": -0.2279958618467383,
+        "maximum": -0.08977423976123017
+      },
+      "generic_centroid_distance": {
+        "median": 0.3390621646569991,
+        "minimum": 0.33365485346455914,
+        "maximum": 0.351262472314704
+      },
+      "median_frozen_direction_Wasserstein": 0.8870097377556103,
+      "median_random_direction_Wasserstein": 1.5406541314707562
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "ablate_F15",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.38328917067508006,
+        "minimum": 0.33137995378011204,
+        "maximum": 0.42849903459568217
+      },
+      "ensemble_mean_difference": {
+        "median": -0.007524834221736831,
+        "minimum": -0.11735229448295431,
+        "maximum": 0.017411698295446587
+      },
+      "generic_centroid_distance": {
+        "median": 0.33833971726826345,
+        "minimum": 0.33510780106438975,
+        "maximum": 0.40723984855821155
+      },
+      "median_frozen_direction_Wasserstein": 1.289001258529808,
+      "median_random_direction_Wasserstein": 2.0563139575227085
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.4115484371971544,
+        "minimum": 0.3516679012578765,
+        "maximum": 0.4532588576913783
+      },
+      "ensemble_mean_difference": {
+        "median": -0.0358846116066287,
+        "minimum": -0.14571207186784618,
+        "maximum": -0.010948079089445284
+      },
+      "generic_centroid_distance": {
+        "median": 0.35826890242973275,
+        "minimum": 0.354458987679376,
+        "maximum": 0.42437567087634687
+      },
+      "median_frozen_direction_Wasserstein": 1.377631677347538,
+      "median_random_direction_Wasserstein": 2.1636348864188255
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "ablate_F15",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.20988440401913458,
+        "minimum": 0.1967189549442391,
+        "maximum": 0.21193515424886908
+      },
+      "ensemble_mean_difference": {
+        "median": -0.09903308882438097,
+        "minimum": -0.13529432300824282,
+        "maximum": -0.016014026078519233
+      },
+      "generic_centroid_distance": {
+        "median": 0.35602871171497097,
+        "minimum": 0.340634575458383,
+        "maximum": 0.3610255279833215
+      },
+      "median_frozen_direction_Wasserstein": 0.7334900815701975,
+      "median_random_direction_Wasserstein": 0.7780171662043351
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.20189619850527246,
+        "minimum": 0.15483425172589338,
+        "maximum": 0.24044050774402162
+      },
+      "ensemble_mean_difference": {
+        "median": -0.18239520733837536,
+        "minimum": -0.2186564415222372,
+        "maximum": -0.09937614459251362
+      },
+      "generic_centroid_distance": {
+        "median": 0.3859078194305596,
+        "minimum": 0.3707293586417649,
+        "maximum": 0.3990212057024402
+      },
+      "median_frozen_direction_Wasserstein": 0.6804538685702618,
+      "median_random_direction_Wasserstein": 0.8320815451227557
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "ablate_F15",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.3896404101278207,
+        "minimum": 0.3495637049127931,
+        "maximum": 0.4055681409826136
+      },
+      "ensemble_mean_difference": {
+        "median": -0.3740759304526939,
+        "minimum": -0.40203435472474935,
+        "maximum": -0.3398269393472362
+      },
+      "generic_centroid_distance": {
+        "median": 0.311001379243156,
+        "minimum": 0.30467093446993365,
+        "maximum": 0.3126982694211406
+      },
+      "median_frozen_direction_Wasserstein": 0.5619729578428578,
+      "median_random_direction_Wasserstein": 0.7477558063960705
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.4282206971628004,
+        "minimum": 0.37954662734642,
+        "maximum": 0.45067227619849204
+      },
+      "ensemble_mean_difference": {
+        "median": -0.42306158576099917,
+        "minimum": -0.4493011868727701,
+        "maximum": -0.3767808325335503
+      },
+      "generic_centroid_distance": {
+        "median": 0.3316143286908004,
+        "minimum": 0.3282526285106298,
+        "maximum": 0.33895263684714144
+      },
+      "median_frozen_direction_Wasserstein": 0.5731535035025968,
+      "median_random_direction_Wasserstein": 0.8910159795083692
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "full",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.3264861628965814,
+        "minimum": 0.18389573342326107,
+        "maximum": 0.34221988434288875
+      },
+      "ensemble_mean_difference": {
+        "median": -0.054297233526217126,
+        "minimum": -0.07873580602436123,
+        "maximum": -0.005646919211390544
+      },
+      "generic_centroid_distance": {
+        "median": 0.3459707302270874,
+        "minimum": 0.3427025029442456,
+        "maximum": 0.37078503576518235
+      },
+      "median_frozen_direction_Wasserstein": 0.9342047005081185,
+      "median_random_direction_Wasserstein": 1.6347619993963884
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.38137629325978234,
+        "minimum": 0.19805840718610268,
+        "maximum": 0.40677578392855174
+      },
+      "ensemble_mean_difference": {
+        "median": -0.11187700463594469,
+        "minimum": -0.14147204661494214,
+        "maximum": -0.0752584524431093
+      },
+      "generic_centroid_distance": {
+        "median": 0.38039701806756465,
+        "minimum": 0.3767593776718768,
+        "maximum": 0.4055935246453346
+      },
+      "median_frozen_direction_Wasserstein": 0.987698469749312,
+      "median_random_direction_Wasserstein": 1.7290366974976514
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "full",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.4029731916241798,
+        "minimum": 0.39528428671126964,
+        "maximum": 0.5324828747316119
+      },
+      "ensemble_mean_difference": {
+        "median": 0.02140098135260937,
+        "minimum": -0.3924489943182094,
+        "maximum": 0.03416252663485547
+      },
+      "generic_centroid_distance": {
+        "median": 0.4453356944927354,
+        "minimum": 0.40898848055004167,
+        "maximum": 0.4864811461369194
+      },
+      "median_frozen_direction_Wasserstein": 1.5107241199836015,
+      "median_random_direction_Wasserstein": 2.0679251561545007
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.4362058694883571,
+        "minimum": 0.4093922070582515,
+        "maximum": 0.5584303084855251
+      },
+      "ensemble_mean_difference": {
+        "median": -0.006958796032282499,
+        "minimum": -0.42080877170310127,
+        "maximum": 0.005802749249963601
+      },
+      "generic_centroid_distance": {
+        "median": 0.46561935662293674,
+        "minimum": 0.4271319299991027,
+        "maximum": 0.5054948735768353
+      },
+      "median_frozen_direction_Wasserstein": 1.6691470368527748,
+      "median_random_direction_Wasserstein": 2.2291372032435834
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "full",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.19176585957921624,
+        "minimum": 0.18440481494329639,
+        "maximum": 0.23097400322607228
+      },
+      "ensemble_mean_difference": {
+        "median": -0.07296171762449855,
+        "minimum": -0.09172862470346478,
+        "maximum": -0.047103754577690726
+      },
+      "generic_centroid_distance": {
+        "median": 0.36957191988494525,
+        "minimum": 0.3575434970269211,
+        "maximum": 0.3724620952463597
+      },
+      "median_frozen_direction_Wasserstein": 0.6843355295765481,
+      "median_random_direction_Wasserstein": 0.8426025236393934
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.19307123612789925,
+        "minimum": 0.15444838279076148,
+        "maximum": 0.20320134527990893
+      },
+      "ensemble_mean_difference": {
+        "median": -0.15632383613849293,
+        "minimum": -0.17509074321745915,
+        "maximum": -0.13046587309168511
+      },
+      "generic_centroid_distance": {
+        "median": 0.40586282290195297,
+        "minimum": 0.3972695885298771,
+        "maximum": 0.4074056438286017
+      },
+      "median_frozen_direction_Wasserstein": 0.7003998959251441,
+      "median_random_direction_Wasserstein": 0.8483205604814733
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "full",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.3037270695278282,
+        "minimum": 0.2761641271313598,
+        "maximum": 0.32746148766262057
+      },
+      "ensemble_mean_difference": {
+        "median": -0.2821028206848506,
+        "minimum": -0.28695253406058585,
+        "maximum": -0.24533043890986234
+      },
+      "generic_centroid_distance": {
+        "median": 0.3280926576386049,
+        "minimum": 0.320937931720071,
+        "maximum": 0.33943131897473827
+      },
+      "median_frozen_direction_Wasserstein": 0.6259512962073626,
+      "median_random_direction_Wasserstein": 0.8344346998331251
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.35977029590690385,
+        "minimum": 0.3267831874790318,
+        "maximum": 0.3673536721889393
+      },
+      "ensemble_mean_difference": {
+        "median": -0.3534331770768538,
+        "minimum": -0.3600017136128735,
+        "maximum": -0.32009844162243445
+      },
+      "generic_centroid_distance": {
+        "median": 0.36270233596912305,
+        "minimum": 0.3539614894702076,
+        "maximum": 0.3748528855055789
+      },
+      "median_frozen_direction_Wasserstein": 0.6610864957473929,
+      "median_random_direction_Wasserstein": 0.8695464510236686
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "naive",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.20324057514198612,
+        "minimum": 0.1488231833643113,
+        "maximum": 0.2741739805764359
+      },
+      "ensemble_mean_difference": {
+        "median": -0.20324057514198612,
+        "minimum": -0.27234452043001567,
+        "maximum": -0.1389904175629899
+      },
+      "generic_centroid_distance": {
+        "median": 0.28906215807413066,
+        "minimum": 0.25891333299072844,
+        "maximum": 0.318634587062103
+      },
+      "median_frozen_direction_Wasserstein": 0.5694809635453146,
+      "median_random_direction_Wasserstein": 0.7740806386419512
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.23160035252687794,
+        "minimum": 0.1706420506037272,
+        "maximum": 0.30070429781490754
+      },
+      "ensemble_mean_difference": {
+        "median": -0.231600352526878,
+        "minimum": -0.30070429781490754,
+        "maximum": -0.16906901810816616
+      },
+      "generic_centroid_distance": {
+        "median": 0.31905395952260646,
+        "minimum": 0.2927809157401899,
+        "maximum": 0.3437759734379886
+      },
+      "median_frozen_direction_Wasserstein": 0.583841592481568,
+      "median_random_direction_Wasserstein": 0.8234677803052899
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "naive",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.23157017734334825,
+        "minimum": 0.21994196880886374,
+        "maximum": 0.2568407436553584
+      },
+      "ensemble_mean_difference": {
+        "median": -0.215298577969171,
+        "minimum": -0.25467942642961683,
+        "maximum": -0.16612878669599418
+      },
+      "generic_centroid_distance": {
+        "median": 0.31352171580093285,
+        "minimum": 0.2907385826696515,
+        "maximum": 0.317020135715458
+      },
+      "median_frozen_direction_Wasserstein": 0.6908125739169522,
+      "median_random_direction_Wasserstein": 1.0515128219960679
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.2651598873070626,
+        "minimum": 0.24431215004410878,
+        "maximum": 0.2830392038145087
+      },
+      "ensemble_mean_difference": {
+        "median": -0.24365835535406288,
+        "minimum": -0.2830392038145087,
+        "maximum": -0.19448856408088605
+      },
+      "generic_centroid_distance": {
+        "median": 0.3450988203883521,
+        "minimum": 0.31978264697782527,
+        "maximum": 0.3471422770495047
+      },
+      "median_frozen_direction_Wasserstein": 0.7202045386253515,
+      "median_random_direction_Wasserstein": 0.9840829812124638
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "naive",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.2746056205274054,
+        "minimum": 0.1932689556564396,
+        "maximum": 0.3279030840923997
+      },
+      "ensemble_mean_difference": {
+        "median": -0.272327033698969,
+        "minimum": -0.31756165417032567,
+        "maximum": -0.1928205164321892
+      },
+      "generic_centroid_distance": {
+        "median": 0.2621107021518983,
+        "minimum": 0.2401067677883373,
+        "maximum": 0.27671419112102186
+      },
+      "median_frozen_direction_Wasserstein": 0.5168463715827749,
+      "median_random_direction_Wasserstein": 0.5944678384027757
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.3006868110838608,
+        "minimum": 0.22118029381708104,
+        "maximum": 0.34834710886689235
+      },
+      "ensemble_mean_difference": {
+        "median": -0.30068681108386086,
+        "minimum": -0.34592143155521754,
+        "maximum": -0.22118029381708107
+      },
+      "generic_centroid_distance": {
+        "median": 0.29250756722397964,
+        "minimum": 0.26733429177102974,
+        "maximum": 0.31104001346957283
+      },
+      "median_frozen_direction_Wasserstein": 0.519298578355711,
+      "median_random_direction_Wasserstein": 0.573974341338047
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "only_F5",
+    "panel": "occurrence",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.23548449479456887,
+        "minimum": 0.23257389618673185,
+        "maximum": 0.2758294880384718
+      },
+      "ensemble_mean_difference": {
+        "median": -0.22922276423772253,
+        "minimum": -0.27299934923366376,
+        "maximum": -0.2189681738974343
+      },
+      "generic_centroid_distance": {
+        "median": 0.321531242357786,
+        "minimum": 0.31400189970568687,
+        "maximum": 0.3265437708367605
+      },
+      "median_frozen_direction_Wasserstein": 0.5927936755782839,
+      "median_random_direction_Wasserstein": 0.8550945891576798
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.2575825416226144,
+        "minimum": 0.254806690284774,
+        "maximum": 0.3035607641947967
+      },
+      "ensemble_mean_difference": {
+        "median": -0.2575825416226144,
+        "minimum": -0.30307794977884,
+        "maximum": -0.24732795128232618
+      },
+      "generic_centroid_distance": {
+        "median": 0.3323710893070046,
+        "minimum": 0.3182823609696193,
+        "maximum": 0.3350151933370655
+      },
+      "median_frozen_direction_Wasserstein": 0.596422288849231,
+      "median_random_direction_Wasserstein": 0.9520650181418565
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "only_F5",
+    "panel": "question_mark_0",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.3224546289779429,
+        "minimum": 0.17005482905164904,
+        "maximum": 0.34564026032242323
+      },
+      "ensemble_mean_difference": {
+        "median": -0.3076790813278506,
+        "minimum": -0.3396501191058239,
+        "maximum": -0.16006344676715573
+      },
+      "generic_centroid_distance": {
+        "median": 0.3323593975435616,
+        "minimum": 0.3259589164210726,
+        "maximum": 0.3363135071418637
+      },
+      "median_frozen_direction_Wasserstein": 0.6594036900227597,
+      "median_random_direction_Wasserstein": 0.8879524865242583
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.3419039591110693,
+        "minimum": 0.19030785652665422,
+        "maximum": 0.36903016996303073
+      },
+      "ensemble_mean_difference": {
+        "median": -0.3360388587127425,
+        "minimum": -0.3680098964907157,
+        "maximum": -0.1884232241520476
+      },
+      "generic_centroid_distance": {
+        "median": 0.3348609214564833,
+        "minimum": 0.3253906707893794,
+        "maximum": 0.3403598498839038
+      },
+      "median_frozen_direction_Wasserstein": 0.6624429878259643,
+      "median_random_direction_Wasserstein": 0.8537863157734468
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "only_F5",
+    "panel": "question_mark_1",
+    "corpora_represented": 3,
+    "sample_occurrences": 48,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.15463832430926663,
+        "minimum": 0.10356723060347457,
+        "maximum": 0.23014486462798775
+      },
+      "ensemble_mean_difference": {
+        "median": -0.057799065838509134,
+        "minimum": -0.15055182006529572,
+        "maximum": 0.04033341385388503
+      },
+      "generic_centroid_distance": {
+        "median": 0.3076351911952309,
+        "minimum": 0.30432817765426096,
+        "maximum": 0.30992125029899115
+      },
+      "median_frozen_direction_Wasserstein": 0.39690220206513227,
+      "median_random_direction_Wasserstein": 0.5046244076591463
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.1629089853010138,
+        "minimum": 0.0891306936080947,
+        "maximum": 0.2558792870956116
+      },
+      "ensemble_mean_difference": {
+        "median": -0.14116118435250352,
+        "minimum": -0.2339139385792901,
+        "maximum": -0.04302870466010936
+      },
+      "generic_centroid_distance": {
+        "median": 0.3278198771791448,
+        "minimum": 0.3273701325851837,
+        "maximum": 0.32918622772179934
+      },
+      "median_frozen_direction_Wasserstein": 0.3833067519196095,
+      "median_random_direction_Wasserstein": 0.5551199050669828
+    }
+  },
+  {
+    "generator": "Qwen2.5",
+    "condition": "only_F5",
+    "panel": "unique_normalised",
+    "corpora_represented": 3,
+    "sample_occurrences": 96,
+    "reference_label_0": {
+      "ensemble_Wasserstein": {
+        "median": 0.18627252490049834,
+        "minimum": 0.18139198306695065,
+        "maximum": 0.21376487067874086
+      },
+      "ensemble_mean_difference": {
+        "median": -0.18569362998060868,
+        "minimum": -0.20441536605775534,
+        "maximum": -0.1759761820219538
+      },
+      "generic_centroid_distance": {
+        "median": 0.29856464414927175,
+        "minimum": 0.28755606675178075,
+        "maximum": 0.31051140357799517
+      },
+      "median_frozen_direction_Wasserstein": 0.5266787723226372,
+      "median_random_direction_Wasserstein": 0.609054055851347
+    },
+    "reference_label_1": {
+      "ensemble_Wasserstein": {
+        "median": 0.2160444314278644,
+        "minimum": 0.20497058575016436,
+        "maximum": 0.23649557740089508
+      },
+      "ensemble_mean_difference": {
+        "median": -0.21577223052578492,
+        "minimum": -0.2344939666029316,
+        "maximum": -0.20433595940684568
+      },
+      "generic_centroid_distance": {
+        "median": 0.2996377762709276,
+        "minimum": 0.2911817038774999,
+        "maximum": 0.31961414616568423
+      },
+      "median_frozen_direction_Wasserstein": 0.49631661453533393,
+      "median_random_direction_Wasserstein": 0.5271989899310161
+    }
+  }
+]
